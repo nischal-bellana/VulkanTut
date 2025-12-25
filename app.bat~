@@ -1,0 +1,2 @@
+g++ vulkantut.cpp -o vulkantut -IC:\VulkanSDK\1.4.321.1\Include -ID:\Projects\Cfiles\glfw-3.4.bin.WIN64\include -LC:\VulkanSDK\1.4.321.1\Lib -LD:\Projects\Cfiles\glfw-3.4.bin.WIN64\lib-mingw-w64 -lvulkan-1 -lglfw3
+vulkantut
