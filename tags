@@ -50,10 +50,12 @@
 CreateDebugUtilsMessengerEXT	./vulkantut.cpp	/^VkResult CreateDebugUtilsMessengerEXT($/;"	f	typeref:typename:VkResult
 DestroyDebugUtilsMessengerEXT	./vulkantut.cpp	/^void DestroyDebugUtilsMessengerEXT($/;"	f	typeref:typename:void
 GLFW_INCLUDE_VULKAN	./vulkantut.cpp	/^#define GLFW_INCLUDE_VULKAN$/;"	d	file:
+GLM_FORCE_RADIANS	./vulkantut.cpp	/^#define GLM_FORCE_RADIANS$/;"	d	file:
 HEIGHT	./vulkantut.cpp	/^const uint32_t HEIGHT = 600;$/;"	v	typeref:typename:const uint32_t
 MAX_FRAMES_IN_FLIGHT	./vulkantut.cpp	/^const int MAX_FRAMES_IN_FLIGHT = 2;$/;"	v	typeref:typename:const int
 QueueFamilyIndices	./vulkantut.cpp	/^struct QueueFamilyIndices{$/;"	s	file:
 SwapChainSupportDetails	./vulkantut.cpp	/^struct SwapChainSupportDetails{$/;"	s	file:
+UniformBufferObject	./vulkantut.cpp	/^struct UniformBufferObject{$/;"	s	file:
 Vertex	./vulkantut.cpp	/^struct Vertex{$/;"	s	file:
 VulkanTut	./vulkantut.cpp	/^class VulkanTut{$/;"	c	file:
 WIDTH	./vulkantut.cpp	/^const uint32_t WIDTH = 800;$/;"	v	typeref:typename:const uint32_t
@@ -69,11 +71,17 @@ cleanUpSwapChain	./vulkantut.cpp	/^		void cleanUpSwapChain(){$/;"	f	class:Vulkan
 color	./vulkantut.cpp	/^	glm::vec3 color;$/;"	m	struct:Vertex	typeref:typename:glm::vec3	file:
 commandBuffers	./vulkantut.cpp	/^		std::vector<VkCommandBuffer> commandBuffers;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkCommandBuffer>	file:
 commandPool	./vulkantut.cpp	/^		VkCommandPool commandPool;$/;"	m	class:VulkanTut	typeref:typename:VkCommandPool	file:
+copyBuffer	./vulkantut.cpp	/^		void copyBuffer(VkBuffer srcBuffer, VkBuffer dstBuffer, VkDeviceSize size){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createBuffer	./vulkantut.cpp	/^		void createBuffer(VkDeviceSize size, VkBufferUsageFlags usage$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createCommandBuffers	./vulkantut.cpp	/^		void createCommandBuffers(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createCommandPool	./vulkantut.cpp	/^		void createCommandPool(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createDescriptorPool	./vulkantut.cpp	/^		void createDescriptorPool(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createDescriptorSetLayout	./vulkantut.cpp	/^		void createDescriptorSetLayout(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createDescriptorSets	./vulkantut.cpp	/^		void createDescriptorSets(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createFramebuffers	./vulkantut.cpp	/^		void createFramebuffers(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createGraphicsPipeline	./vulkantut.cpp	/^		void createGraphicsPipeline(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createImageViews	./vulkantut.cpp	/^		void createImageViews(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createIndexBuffer	./vulkantut.cpp	/^		void createIndexBuffer(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createInstance	./vulkantut.cpp	/^		void createInstance(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createLogicalDevice	./vulkantut.cpp	/^		void createLogicalDevice(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createRenderPass	./vulkantut.cpp	/^		void createRenderPass(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
@@ -81,15 +89,20 @@ createShaderModule	./vulkantut.cpp	/^		VkShaderModule createShaderModule(const s
 createSurface	./vulkantut.cpp	/^		void createSurface(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createSwapChain	./vulkantut.cpp	/^		void createSwapChain(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createSyncObjects	./vulkantut.cpp	/^		void createSyncObjects(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createUniformBuffers	./vulkantut.cpp	/^		void createUniformBuffers(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createVertexBuffer	./vulkantut.cpp	/^		void createVertexBuffer(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 currentFrame	./vulkantut.cpp	/^		uint32_t currentFrame = 0;$/;"	m	class:VulkanTut	typeref:typename:uint32_t	file:
 debugCallback	./vulkantut.cpp	/^		static VKAPI_ATTR VkBool32 VKAPI_CALL debugCallback($/;"	f	class:VulkanTut	typeref:typename:VKAPI_ATTR VkBool32 VKAPI_CALL	file:
 debugMessenger	./vulkantut.cpp	/^		VkDebugUtilsMessengerEXT debugMessenger;$/;"	m	class:VulkanTut	typeref:typename:VkDebugUtilsMessengerEXT	file:
+descriptorPool	./vulkantut.cpp	/^		VkDescriptorPool descriptorPool;$/;"	m	class:VulkanTut	typeref:typename:VkDescriptorPool	file:
+descriptorSetLayout	./vulkantut.cpp	/^		VkDescriptorSetLayout descriptorSetLayout;$/;"	m	class:VulkanTut	typeref:typename:VkDescriptorSetLayout	file:
+descriptorSets	./vulkantut.cpp	/^		std::vector<VkDescriptorSet> descriptorSets;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkDescriptorSet>	file:
 device	./vulkantut.cpp	/^		VkDevice device;$/;"	m	class:VulkanTut	typeref:typename:VkDevice	file:
 deviceExtensions	./vulkantut.cpp	/^		const std::vector<const char*> deviceExtensions = {VK_KHR_SWAPCHAIN_EXTENSION_NAME};$/;"	m	class:VulkanTut	typeref:typename:const std::vector<const char * >	file:
 drawFrame	./vulkantut.cpp	/^		void drawFrame(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 enableValidationLayers	./vulkantut.cpp	/^	const bool enableValidationLayers = false;$/;"	m	class:VulkanTut	typeref:typename:const bool	file:
 enableValidationLayers	./vulkantut.cpp	/^	const bool enableValidationLayers = true;$/;"	m	class:VulkanTut	typeref:typename:const bool	file:
+findMemoryType	./vulkantut.cpp	/^		uint32_t findMemoryType(uint32_t typeFilter, VkMemoryPropertyFlags properties){$/;"	f	class:VulkanTut	typeref:typename:uint32_t	file:
 findQueueFamilies	./vulkantut.cpp	/^		QueueFamilyIndices findQueueFamilies(VkPhysicalDevice device){$/;"	f	class:VulkanTut	typeref:typename:QueueFamilyIndices	file:
 formats	./vulkantut.cpp	/^	std::vector<VkSurfaceFormatKHR> formats;$/;"	m	struct:SwapChainSupportDetails	typeref:typename:std::vector<VkSurfaceFormatKHR>	file:
 framebufferResizeCallback	./vulkantut.cpp	/^		static void framebufferResizeCallback(GLFWwindow* window, int width, int height){$/;"	f	class:VulkanTut	typeref:typename:void	file:
@@ -102,6 +115,9 @@ graphicsPipeline	./vulkantut.cpp	/^		VkPipeline graphicsPipeline;$/;"	m	class:Vu
 graphicsQueue	./vulkantut.cpp	/^		VkQueue graphicsQueue;$/;"	m	class:VulkanTut	typeref:typename:VkQueue	file:
 imageAvailableSemaphores	./vulkantut.cpp	/^		std::vector<VkSemaphore> imageAvailableSemaphores;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkSemaphore>	file:
 inFlightFences	./vulkantut.cpp	/^		std::vector<VkFence> inFlightFences;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkFence>	file:
+indexBuffer	./vulkantut.cpp	/^		VkBuffer indexBuffer;$/;"	m	class:VulkanTut	typeref:typename:VkBuffer	file:
+indexBufferMemory	./vulkantut.cpp	/^		VkDeviceMemory indexBufferMemory;$/;"	m	class:VulkanTut	typeref:typename:VkDeviceMemory	file:
+indices	./vulkantut.cpp	/^		const std::vector<uint16_t> indices = {$/;"	m	class:VulkanTut	typeref:typename:const std::vector<uint16_t>	file:
 initVulkan	./vulkantut.cpp	/^		void initVulkan(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 initWindow	./vulkantut.cpp	/^		void initWindow(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 instance	./vulkantut.cpp	/^		VkInstance instance;$/;"	m	class:VulkanTut	typeref:typename:VkInstance	file:
@@ -109,6 +125,7 @@ isComplete	./vulkantut.cpp	/^	bool isComplete(){$/;"	f	struct:QueueFamilyIndices
 isDeviceSuitable	./vulkantut.cpp	/^		bool isDeviceSuitable(VkPhysicalDevice device){$/;"	f	class:VulkanTut	typeref:typename:bool	file:
 main	./vulkantut.cpp	/^int main(){$/;"	f	typeref:typename:int
 mainLoop	./vulkantut.cpp	/^		void mainLoop(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+model	./vulkantut.cpp	/^	glm::mat4 model;$/;"	m	struct:UniformBufferObject	typeref:typename:glm::mat4	file:
 otherRequiredExtensions	./vulkantut.cpp	/^		const std::vector<const char*> otherRequiredExtensions = {$/;"	m	class:VulkanTut	typeref:typename:const std::vector<const char * >	file:
 physicalDevice	./vulkantut.cpp	/^		VkPhysicalDevice physicalDevice = VK_NULL_HANDLE;$/;"	m	class:VulkanTut	typeref:typename:VkPhysicalDevice	file:
 pickPhysicalDevice	./vulkantut.cpp	/^		void pickPhysicalDevice(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
@@ -118,10 +135,10 @@ pos	./vulkantut.cpp	/^	glm::vec2 pos;$/;"	m	struct:Vertex	typeref:typename:glm::
 presentFamily	./vulkantut.cpp	/^	std::optional<uint32_t> presentFamily;$/;"	m	struct:QueueFamilyIndices	typeref:typename:std::optional<uint32_t>	file:
 presentModes	./vulkantut.cpp	/^	std::vector<VkPresentModeKHR> presentModes;$/;"	m	struct:SwapChainSupportDetails	typeref:typename:std::vector<VkPresentModeKHR>	file:
 presentQueue	./vulkantut.cpp	/^		VkQueue presentQueue;$/;"	m	class:VulkanTut	typeref:typename:VkQueue	file:
+proj	./vulkantut.cpp	/^	glm::mat4 proj;$/;"	m	struct:UniformBufferObject	typeref:typename:glm::mat4	file:
 querySwapChainSupport	./vulkantut.cpp	/^		SwapChainSupportDetails querySwapChainSupport(VkPhysicalDevice device){$/;"	f	class:VulkanTut	typeref:typename:SwapChainSupportDetails	file:
 readFile	./vulkantut.cpp	/^		static std::vector<char> readFile(const std::string& filename){$/;"	f	class:VulkanTut	typeref:typename:std::vector<char>	file:
-recordCommandBuffer	./vulkantut.cpp	/^		void recordCommandBuffer(VkCommandBuffer commandBuffer, uint32_t imageIndex){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-recordCommandBuffers	./vulkantut.cpp	/^		void recordCommandBuffers(std::vector<VkCommandBuffer> commandBuffers){$/;"	f	class:VulkanTut	typeref:typename:void	file:
+recordCommandBuffer	./vulkantut.cpp	/^		void recordCommandBuffer(VkCommandBuffer commandBuffer, uint32_t imageIndex, uint32_t currentF/;"	f	class:VulkanTut	typeref:typename:void	file:
 recreateSwapChain	./vulkantut.cpp	/^		void recreateSwapChain(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 renderFinishedSemaphores	./vulkantut.cpp	/^		std::vector<VkSemaphore> renderFinishedSemaphores;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkSemaphore>	file:
 renderPass	./vulkantut.cpp	/^		VkRenderPass renderPass;$/;"	m	class:VulkanTut	typeref:typename:VkRenderPass	file:
@@ -135,6 +152,13 @@ swapChainFramebuffers	./vulkantut.cpp	/^		std::vector<VkFramebuffer> swapChainFr
 swapChainImageFormat	./vulkantut.cpp	/^		VkFormat swapChainImageFormat;$/;"	m	class:VulkanTut	typeref:typename:VkFormat	file:
 swapChainImageViews	./vulkantut.cpp	/^		std::vector<VkImageView> swapChainImageViews;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkImageView>	file:
 swapChainImages	./vulkantut.cpp	/^		std::vector<VkImage> swapChainImages;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkImage>	file:
+uniformBuffers	./vulkantut.cpp	/^		std::vector<VkBuffer> uniformBuffers;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkBuffer>	file:
+uniformBuffersMapped	./vulkantut.cpp	/^		std::vector<void*> uniformBuffersMapped;$/;"	m	class:VulkanTut	typeref:typename:std::vector<void * >	file:
+uniformBuffersMemory	./vulkantut.cpp	/^		std::vector<VkDeviceMemory> uniformBuffersMemory;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkDeviceMemory>	file:
+updateUniformBuffer	./vulkantut.cpp	/^		void updateUniformBuffer(uint32_t currentFrame){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 validationLayers	./vulkantut.cpp	/^		const std::vector<const char*> validationLayers = {$/;"	m	class:VulkanTut	typeref:typename:const std::vector<const char * >	file:
+vertexBuffer	./vulkantut.cpp	/^		VkBuffer vertexBuffer;$/;"	m	class:VulkanTut	typeref:typename:VkBuffer	file:
+vertexBufferMemory	./vulkantut.cpp	/^		VkDeviceMemory vertexBufferMemory;$/;"	m	class:VulkanTut	typeref:typename:VkDeviceMemory	file:
 vertices	./vulkantut.cpp	/^		const std::vector<Vertex> vertices = {$/;"	m	class:VulkanTut	typeref:typename:const std::vector<Vertex>	file:
+view	./vulkantut.cpp	/^	glm::mat4 view;$/;"	m	struct:UniformBufferObject	typeref:typename:glm::mat4	file:
 window	./vulkantut.cpp	/^		GLFWwindow* window;$/;"	m	class:VulkanTut	typeref:typename:GLFWwindow *	file:
