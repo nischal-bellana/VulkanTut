@@ -1,6 +1,6 @@
 #tutorial doc
 *.pdf
 #machine specific batch file
-app.bat
+*compileApp.bat*
 #executable file
 *.exe
