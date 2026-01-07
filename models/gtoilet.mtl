@@ -1,0 +1,14 @@
+newmtl Gtoilet40Collar1Mtl
+Material Color
+Ka 1 1 1
+Kd 1 1 1
+Ks 0.0627451 0.0627451 0.0627451 
+
+d 1
+
+Ns 0
+
+map_Ka Gtoilet40Collar1_diff.png
+map_Kd Gtoilet40Collar1_diff.png
+map_d Gtoilet40Collar1_diff.png
+
