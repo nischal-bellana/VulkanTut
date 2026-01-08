@@ -49,31 +49,16 @@
 !_TAG_ROLE_DESCRIPTION!C++!partition	imported	/imported with "imported ..."/
 CreateDebugUtilsMessengerEXT	./vulkantut.cpp	/^VkResult CreateDebugUtilsMessengerEXT($/;"	f	typeref:typename:VkResult
 DestroyDebugUtilsMessengerEXT	./vulkantut.cpp	/^void DestroyDebugUtilsMessengerEXT($/;"	f	typeref:typename:void
-Error	./tiny_obj_loader.h	/^  const std::string &Error() const { return error_; }$/;"	f	class:tinyobj::ObjReader	typeref:typename:const std::string &
 FAST_BITS	./stb_image.h	/^#define FAST_BITS /;"	d
 GLFW_INCLUDE_VULKAN	./vulkantut.cpp	/^#define GLFW_INCLUDE_VULKAN$/;"	d	file:
+GLM_ENABLE_EXPERIMENTAL	./vulkantut.cpp	/^#define GLM_ENABLE_EXPERIMENTAL$/;"	d	file:
 GLM_FORCE_DEPTH_ZERO_TO_ONE	./vulkantut.cpp	/^#define GLM_FORCE_DEPTH_ZERO_TO_ONE$/;"	d	file:
 GLM_FORCE_RADIANS	./vulkantut.cpp	/^#define GLM_FORCE_RADIANS$/;"	d	file:
-GetAmbient	./tiny_obj_loader.h	/^  std::array<double, 3> GetAmbient() {$/;"	f	struct:tinyobj::material_t	typeref:typename:std::array<double,3>
-GetAttrib	./tiny_obj_loader.h	/^  const attrib_t &GetAttrib() const { return attrib_; }$/;"	f	class:tinyobj::ObjReader	typeref:typename:const attrib_t &
-GetCustomParameter	./tiny_obj_loader.h	/^  std::string GetCustomParameter(const std::string &key) {$/;"	f	struct:tinyobj::material_t	typeref:typename:std::string
-GetDiffuse	./tiny_obj_loader.h	/^  std::array<double, 3> GetDiffuse() {$/;"	f	struct:tinyobj::material_t	typeref:typename:std::array<double,3>
-GetEmission	./tiny_obj_loader.h	/^  std::array<double, 3> GetEmission() {$/;"	f	struct:tinyobj::material_t	typeref:typename:std::array<double,3>
-GetLength	./tiny_obj_loader.h	/^inline real_t GetLength(TinyObjPoint &e) {$/;"	f	namespace:tinyobj	typeref:typename:real_t
-GetMaterials	./tiny_obj_loader.h	/^  const std::vector<material_t> &GetMaterials() const { return materials_; }$/;"	f	class:tinyobj::ObjReader	typeref:typename:const std::vector<material_t> &
-GetShapes	./tiny_obj_loader.h	/^  const std::vector<shape_t> &GetShapes() const { return shapes_; }$/;"	f	class:tinyobj::ObjReader	typeref:typename:const std::vector<shape_t> &
-GetSpecular	./tiny_obj_loader.h	/^  std::array<double, 3> GetSpecular() {$/;"	f	struct:tinyobj::material_t	typeref:typename:std::array<double,3>
-GetTransmittance	./tiny_obj_loader.h	/^  std::array<double, 3> GetTransmittance() {$/;"	f	struct:tinyobj::material_t	typeref:typename:std::array<double,3>
-GetVertexWeights	./tiny_obj_loader.h	/^  const std::vector<real_t> &GetVertexWeights() const { return vertex_weights; }$/;"	f	struct:tinyobj::attrib_t	typeref:typename:const std::vector<real_t> &
-GetVertices	./tiny_obj_loader.h	/^  const std::vector<real_t> &GetVertices() const { return vertices; }$/;"	f	struct:tinyobj::attrib_t	typeref:typename:const std::vector<real_t> &
 HEIGHT	./vulkantut.cpp	/^const uint32_t HEIGHT = 600;$/;"	v	typeref:typename:const uint32_t
 IS_DIGIT	./tiny_obj_loader.h	/^#define IS_DIGIT(/;"	d
 IS_NEW_LINE	./tiny_obj_loader.h	/^#define IS_NEW_LINE(/;"	d
 IS_SPACE	./tiny_obj_loader.h	/^#define IS_SPACE(/;"	d
 InitMaterial	./tiny_obj_loader.h	/^static void InitMaterial(material_t *material) {$/;"	f	namespace:tinyobj	typeref:typename:void
-InitTexOpt	./tiny_obj_loader.h	/^static void InitTexOpt(texture_option_t *texopt, const bool is_bump) {$/;"	f	namespace:tinyobj	typeref:typename:void
-IsEmpty	./tiny_obj_loader.h	/^  bool IsEmpty() const {$/;"	f	struct:tinyobj::PrimGroup	typeref:typename:bool
-JoinPath	./tiny_obj_loader.h	/^static std::string JoinPath(const std::string &dir,$/;"	f	namespace:tinyobj	typeref:typename:std::string
 LoadMtl	./tiny_obj_loader.h	/^void LoadMtl(std::map<std::string, int> *material_map,$/;"	f	namespace:tinyobj	typeref:typename:void
 LoadObj	./tiny_obj_loader.h	/^bool LoadObj(attrib_t *attrib, std::vector<shape_t> *shapes,$/;"	f	namespace:tinyobj	typeref:typename:bool
 LoadObjWithCallback	./tiny_obj_loader.h	/^bool LoadObjWithCallback(std::istream &inStream, const callback_t &callback,$/;"	f	namespace:tinyobj	typeref:typename:bool
@@ -85,16 +70,7 @@ MaterialReader	./tiny_obj_loader.h	/^  MaterialReader() {}$/;"	f	class:tinyobj::
 MaterialReader	./tiny_obj_loader.h	/^class MaterialReader {$/;"	c	namespace:tinyobj
 MaterialStreamReader	./tiny_obj_loader.h	/^  explicit MaterialStreamReader(std::istream &inStream)$/;"	f	class:tinyobj::MaterialStreamReader
 MaterialStreamReader	./tiny_obj_loader.h	/^class MaterialStreamReader : public MaterialReader {$/;"	c	namespace:tinyobj
-Normalize	./tiny_obj_loader.h	/^inline TinyObjPoint Normalize(TinyObjPoint e) {$/;"	f	namespace:tinyobj	typeref:typename:TinyObjPoint
-ObjReader	./tiny_obj_loader.h	/^  ObjReader() : valid_(false) {}$/;"	f	class:tinyobj::ObjReader
-ObjReader	./tiny_obj_loader.h	/^class ObjReader {$/;"	c	namespace:tinyobj
-ObjReaderConfig	./tiny_obj_loader.h	/^  ObjReaderConfig()$/;"	f	struct:tinyobj::ObjReaderConfig
-ObjReaderConfig	./tiny_obj_loader.h	/^struct ObjReaderConfig {$/;"	s	namespace:tinyobj
-ParseFromFile	./tiny_obj_loader.h	/^bool ObjReader::ParseFromFile(const std::string &filename,$/;"	f	class:tinyobj::ObjReader	typeref:typename:bool
-ParseFromString	./tiny_obj_loader.h	/^bool ObjReader::ParseFromString(const std::string &obj_text,$/;"	f	class:tinyobj::ObjReader	typeref:typename:bool
-ParseTextureNameAndOption	./tiny_obj_loader.h	/^bool ParseTextureNameAndOption(std::string *texname, texture_option_t *texopt,$/;"	f	namespace:tinyobj	typeref:typename:bool
-Point	./tiny_obj_loader.h	/^          using Point = std::array<real_t, 2>;$/;"	t	function:tinyobj::exportGroupsToShape	typeref:typename:std::array<real_t,2>
-PrimGroup	./tiny_obj_loader.h	/^struct PrimGroup {$/;"	s	namespace:tinyobj
+ParseTextureNameAndOption	./tiny_obj_loader.h	/^static bool ParseTextureNameAndOption(std::string *texname,$/;"	f	namespace:tinyobj	typeref:typename:bool
 QueueFamilyIndices	./vulkantut.cpp	/^struct QueueFamilyIndices{$/;"	s	file:
 STBIDEF	./stb_image.h	/^#define STBIDEF /;"	d
 STBI_ASSERT	./stb_image.h	/^#define STBI_ASSERT(/;"	d
@@ -153,11 +129,7 @@ STBI_grey_alpha	./stb_image.h	/^   STBI_grey_alpha = 2,$/;"	e	enum:__anon46384fc
 STBI_rgb	./stb_image.h	/^   STBI_rgb        = 3,$/;"	e	enum:__anon46384fc30103
 STBI_rgb_alpha	./stb_image.h	/^   STBI_rgb_alpha  = 4$/;"	e	enum:__anon46384fc30103
 STB_IMAGE_IMPLEMENTATION	./vulkantut.cpp	/^#define STB_IMAGE_IMPLEMENTATION$/;"	d	file:
-SetAmbient	./tiny_obj_loader.h	/^  void SetAmbient(std::array<double, 3> &a) {$/;"	f	struct:tinyobj::material_t	typeref:typename:void
-SetDiffuse	./tiny_obj_loader.h	/^  void SetDiffuse(std::array<double, 3> &a) {$/;"	f	struct:tinyobj::material_t	typeref:typename:void
-SetSpecular	./tiny_obj_loader.h	/^  void SetSpecular(std::array<double, 3> &a) {$/;"	f	struct:tinyobj::material_t	typeref:typename:void
-SetTransmittance	./tiny_obj_loader.h	/^  void SetTransmittance(std::array<double, 3> &a) {$/;"	f	struct:tinyobj::material_t	typeref:typename:void
-SplitString	./tiny_obj_loader.h	/^static void SplitString(const std::string &s, char delim, char escape,$/;"	f	namespace:tinyobj	typeref:typename:void
+SplitString	./tiny_obj_loader.h	/^static void SplitString(const std::string &s, char delim,$/;"	f	namespace:tinyobj	typeref:typename:void
 SwapChainSupportDetails	./vulkantut.cpp	/^struct SwapChainSupportDetails{$/;"	s	file:
 TEXTURE_PATH	./vulkantut.cpp	/^const std::string TEXTURE_PATH = "textures\/gtoilet.png";$/;"	v	typeref:typename:const std::string
 TEXTURE_TYPE_CUBE_BACK	./tiny_obj_loader.h	/^  TEXTURE_TYPE_CUBE_BACK,$/;"	e	enum:tinyobj::__anonff1eb1cc0103
@@ -169,18 +141,12 @@ TEXTURE_TYPE_CUBE_TOP	./tiny_obj_loader.h	/^  TEXTURE_TYPE_CUBE_TOP,$/;"	e	enum:
 TEXTURE_TYPE_NONE	./tiny_obj_loader.h	/^  TEXTURE_TYPE_NONE,  \/\/ default$/;"	e	enum:tinyobj::__anonff1eb1cc0103
 TEXTURE_TYPE_SPHERE	./tiny_obj_loader.h	/^  TEXTURE_TYPE_SPHERE,$/;"	e	enum:tinyobj::__anonff1eb1cc0103
 TINYOBJLOADER_IMPLEMENTATION	./vulkantut.cpp	/^#define TINYOBJLOADER_IMPLEMENTATION$/;"	d	file:
-TINYOBJ_OVERRIDE	./tiny_obj_loader.h	/^#define TINYOBJ_OVERRIDE /;"	d
+TINYOBJ_SSCANF_BUFFER_SIZE	./tiny_obj_loader.h	/^#define TINYOBJ_SSCANF_BUFFER_SIZE /;"	d
 TINY_OBJ_LOADER_H_	./tiny_obj_loader.h	/^#define TINY_OBJ_LOADER_H_$/;"	d
-TinyObjPoint	./tiny_obj_loader.h	/^  TinyObjPoint() : x(0), y(0), z(0) {}$/;"	f	struct:tinyobj::TinyObjPoint
-TinyObjPoint	./tiny_obj_loader.h	/^  TinyObjPoint(real_t x_, real_t y_, real_t z_) : x(x_), y(y_), z(z_) {}$/;"	f	struct:tinyobj::TinyObjPoint
-TinyObjPoint	./tiny_obj_loader.h	/^struct TinyObjPoint {$/;"	s	namespace:tinyobj
 UniformBufferObject	./vulkantut.cpp	/^struct UniformBufferObject{$/;"	s	file:
-Valid	./tiny_obj_loader.h	/^  bool Valid() const { return valid_; }$/;"	f	class:tinyobj::ObjReader	typeref:typename:bool
 Vertex	./vulkantut.cpp	/^struct Vertex{$/;"	s	file:
 VulkanTut	./vulkantut.cpp	/^class VulkanTut{$/;"	c	file:
 WIDTH	./vulkantut.cpp	/^const uint32_t WIDTH = 800;$/;"	v	typeref:typename:const uint32_t
-Warning	./tiny_obj_loader.h	/^  const std::string &Warning() const { return warning_; }$/;"	f	class:tinyobj::ObjReader	typeref:typename:const std::string &
-WorldToLocal	./tiny_obj_loader.h	/^inline TinyObjPoint WorldToLocal(const TinyObjPoint &a, const TinyObjPoint &u,$/;"	f	namespace:tinyobj	typeref:typename:TinyObjPoint
 YCbCr_to_RGB_kernel	./stb_image.h	/^   void (*YCbCr_to_RGB_kernel)(stbi_uc *out, const stbi_uc *y, const stbi_uc *pcb, const stbi_uc/;"	m	struct:__anon46384fc30808	typeref:typename:void (*)(stbi_uc * out,const stbi_uc * y,const stbi_uc * pcb,const stbi_uc * pcr,int count,int step)
 __anon46384fc30103	./stb_image.h	/^{$/;"	g
 __anon46384fc30208	./stb_image.h	/^{$/;"	s
@@ -202,36 +168,40 @@ __anon46384fc31108	./stb_image.h	/^{$/;"	s
 __anon46384fc31208	./stb_image.h	/^{$/;"	s
 __anon46384fc31308	./stb_image.h	/^{$/;"	s
 __anonff1eb1cc0103	./tiny_obj_loader.h	/^typedef enum {$/;"	g	namespace:tinyobj
-__line_t	./tiny_obj_loader.h	/^struct __line_t {$/;"	s	namespace:tinyobj
-__points_t	./tiny_obj_loader.h	/^struct __points_t {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0208	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0308	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0408	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0508	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0608	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0708	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
+__anonff1eb1cc0808	./tiny_obj_loader.h	/^typedef struct {$/;"	s	namespace:tinyobj
 all_a	./stb_image.h	/^   unsigned int mr,mg,mb,ma, all_a;$/;"	m	struct:__anon46384fc31008	typeref:typename:unsigned int
-alpha_texname	./tiny_obj_loader.h	/^  std::string alpha_texname;               \/\/ map_d$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-alpha_texopt	./tiny_obj_loader.h	/^  texture_option_t alpha_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-ambient	./tiny_obj_loader.h	/^  real_t ambient[3];$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t[3]
-ambient_texname	./tiny_obj_loader.h	/^  std::string ambient_texname;   \/\/ map_Ka. For ambient or ambient occlusion.$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-ambient_texopt	./tiny_obj_loader.h	/^  texture_option_t ambient_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-anisotropy	./tiny_obj_loader.h	/^  real_t anisotropy;           \/\/ aniso. [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-anisotropy_rotation	./tiny_obj_loader.h	/^  real_t anisotropy_rotation;  \/\/ anisor. [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
+alpha_texname	./tiny_obj_loader.h	/^  std::string alpha_texname;               \/\/ map_d$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+alpha_texopt	./tiny_obj_loader.h	/^  texture_option_t alpha_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+ambient	./tiny_obj_loader.h	/^  real_t ambient[3];$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t[3]
+ambient_texname	./tiny_obj_loader.h	/^  std::string ambient_texname;             \/\/ map_Ka$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+ambient_texopt	./tiny_obj_loader.h	/^  texture_option_t ambient_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+anisotropy	./tiny_obj_loader.h	/^  real_t anisotropy;           \/\/ aniso. [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+anisotropy_rotation	./tiny_obj_loader.h	/^  real_t anisotropy_rotation;  \/\/ anisor. [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
 app14_color_transform	./stb_image.h	/^   int            app14_color_transform; \/\/ Adobe APP14 tag$/;"	m	struct:__anon46384fc30808	typeref:typename:int
-attrib_	./tiny_obj_loader.h	/^  attrib_t attrib_;$/;"	m	class:tinyobj::ObjReader	typeref:typename:attrib_t
-attrib_t	./tiny_obj_loader.h	/^  attrib_t() {}$/;"	f	struct:tinyobj::attrib_t
-attrib_t	./tiny_obj_loader.h	/^struct attrib_t {$/;"	s	namespace:tinyobj
+attrib_t	./tiny_obj_loader.h	/^} attrib_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0808
 background	./stb_image.h	/^   stbi_uc *background;          \/\/ The current "background" as far as a gif is concerned$/;"	m	struct:__anon46384fc31308	typeref:typename:stbi_uc *
 beginSingleTimeCommands	./vulkantut.cpp	/^		VkCommandBuffer beginSingleTimeCommands(){$/;"	f	class:VulkanTut	typeref:typename:VkCommandBuffer	file:
 bgindex	./stb_image.h	/^   int flags, bgindex, ratio, transparent, eflags;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 bits_per_channel	./stb_image.h	/^   int bits_per_channel;$/;"	m	struct:__anon46384fc30508	typeref:typename:int
-blendu	./tiny_obj_loader.h	/^  bool blendu;   \/\/ -blendu (default on)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:bool
-blendv	./tiny_obj_loader.h	/^  bool blendv;   \/\/ -blendv (default on)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:bool
+blendu	./tiny_obj_loader.h	/^  bool blendu;   \/\/ -blendu (default on)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:bool
+blendv	./tiny_obj_loader.h	/^  bool blendv;   \/\/ -blendv (default on)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:bool
 bpp	./stb_image.h	/^   int bpp, offset, hsz;$/;"	m	struct:__anon46384fc31008	typeref:typename:int
-brightness	./tiny_obj_loader.h	/^  real_t brightness;        \/\/ base_value in -mm option (default 0)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t
+brightness	./tiny_obj_loader.h	/^  real_t brightness;        \/\/ base_value in -mm option (default 0)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t
 buffer_start	./stb_image.h	/^   stbi_uc buffer_start[128];$/;"	m	struct:__anon46384fc30308	typeref:typename:stbi_uc[128]
 buflen	./stb_image.h	/^   int buflen;$/;"	m	struct:__anon46384fc30308	typeref:typename:int
-bump_multiplier	./tiny_obj_loader.h	/^  real_t bump_multiplier;  \/\/ -bm (for bump maps only, default 1.0)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t
-bump_texname	./tiny_obj_loader.h	/^  std::string bump_texname;                \/\/ map_bump, map_Bump, bump$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-bump_texopt	./tiny_obj_loader.h	/^  texture_option_t bump_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
+bump_multiplier	./tiny_obj_loader.h	/^  real_t bump_multiplier;  \/\/ -bm (for bump maps only, default 1.0)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t
+bump_texname	./tiny_obj_loader.h	/^  std::string bump_texname;                \/\/ map_bump, bump$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+bump_texopt	./tiny_obj_loader.h	/^  texture_option_t bump_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
 callback_already_read	./stb_image.h	/^   int callback_already_read;$/;"	m	struct:__anon46384fc30308	typeref:typename:int
-callback_t	./tiny_obj_loader.h	/^  callback_t()$/;"	f	struct:tinyobj::callback_t
-callback_t	./tiny_obj_loader.h	/^struct callback_t {$/;"	s	namespace:tinyobj
+callback_t	./tiny_obj_loader.h	/^} callback_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::callback_t_
+callback_t_	./tiny_obj_loader.h	/^  callback_t_()$/;"	f	struct:tinyobj::callback_t_
+callback_t_	./tiny_obj_loader.h	/^typedef struct callback_t_ {$/;"	s	namespace:tinyobj
 capabilities	./vulkantut.cpp	/^	VkSurfaceCapabilitiesKHR capabilities;$/;"	m	struct:SwapChainSupportDetails	typeref:typename:VkSurfaceCapabilitiesKHR	file:
 channel	./stb_image.h	/^   stbi_uc size,type,channel;$/;"	m	struct:__anon46384fc31108	typeref:typename:stbi_uc
 channel_order	./stb_image.h	/^   int channel_order;$/;"	m	struct:__anon46384fc30508	typeref:typename:int
@@ -241,12 +211,11 @@ checkValidationLayerSupport	./vulkantut.cpp	/^		bool checkValidationLayerSupport
 chooseSwapExtent	./vulkantut.cpp	/^		VkExtent2D chooseSwapExtent(const VkSurfaceCapabilitiesKHR& capabilities){$/;"	f	class:VulkanTut	typeref:typename:VkExtent2D	file:
 chooseSwapPresentMode	./vulkantut.cpp	/^		VkPresentModeKHR chooseSwapPresentMode(const std::vector<VkPresentModeKHR>& availablePresentMo/;"	f	class:VulkanTut	typeref:typename:VkPresentModeKHR	file:
 chooseSwapSurfaceFormat	./vulkantut.cpp	/^		VkSurfaceFormatKHR chooseSwapSurfaceFormat(const std::vector<VkSurfaceFormatKHR>& availableFor/;"	f	class:VulkanTut	typeref:typename:VkSurfaceFormatKHR	file:
-clamp	./tiny_obj_loader.h	/^  bool clamp;               \/\/ -clamp (default false)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:bool
+clamp	./tiny_obj_loader.h	/^  bool clamp;    \/\/ -clamp (default false)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:bool
 cleanUp	./vulkantut.cpp	/^		void cleanUp(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 cleanUpSwapChain	./vulkantut.cpp	/^		void cleanUpSwapChain(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-clear	./tiny_obj_loader.h	/^  void clear() {$/;"	f	struct:tinyobj::PrimGroup	typeref:typename:void
-clearcoat_roughness	./tiny_obj_loader.h	/^  real_t clearcoat_roughness;  \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-clearcoat_thickness	./tiny_obj_loader.h	/^  real_t clearcoat_thickness;  \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
+clearcoat_roughness	./tiny_obj_loader.h	/^  real_t clearcoat_roughness;  \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+clearcoat_thickness	./tiny_obj_loader.h	/^  real_t clearcoat_thickness;  \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
 code	./stb_image.h	/^   stbi__uint16 code[256];$/;"	m	struct:__anon46384fc30708	typeref:typename:stbi__uint16[256]
 code_bits	./stb_image.h	/^   int            code_bits;   \/\/ number of valid bits$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 code_buffer	./stb_image.h	/^   stbi__uint32   code_buffer; \/\/ jpeg entropy-coded buffer$/;"	m	struct:__anon46384fc30808	typeref:typename:stbi__uint32
@@ -256,15 +225,17 @@ coeff	./stb_image.h	/^      short   *coeff;   \/\/ progressive only$/;"	m	struct
 coeff_h	./stb_image.h	/^      int      coeff_w, coeff_h; \/\/ number of 8x8 coefficient blocks$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 coeff_w	./stb_image.h	/^      int      coeff_w, coeff_h; \/\/ number of 8x8 coefficient blocks$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 color	./vulkantut.cpp	/^	glm::vec3 color;$/;"	m	struct:Vertex	typeref:typename:glm::vec3	file:
+colorImage	./vulkantut.cpp	/^		VkImage colorImage;$/;"	m	class:VulkanTut	typeref:typename:VkImage	file:
+colorImageMemory	./vulkantut.cpp	/^		VkDeviceMemory colorImageMemory;$/;"	m	class:VulkanTut	typeref:typename:VkDeviceMemory	file:
+colorImageView	./vulkantut.cpp	/^		VkImageView colorImageView;$/;"	m	class:VulkanTut	typeref:typename:VkImageView	file:
 color_table	./stb_image.h	/^   stbi_uc *color_table;$/;"	m	struct:__anon46384fc31308	typeref:typename:stbi_uc *
-colors	./tiny_obj_loader.h	/^  std::vector<real_t> colors;       \/\/ extension: vertex colors$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<real_t>
-colorspace	./tiny_obj_loader.h	/^  std::string colorspace;  \/\/ Explicitly specify color space of stored texel$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:std::string
 commandBuffers	./vulkantut.cpp	/^		std::vector<VkCommandBuffer> commandBuffers;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkCommandBuffer>	file:
 commandPool	./vulkantut.cpp	/^		VkCommandPool commandPool;$/;"	m	class:VulkanTut	typeref:typename:VkCommandPool	file:
-contrast	./tiny_obj_loader.h	/^  real_t contrast;          \/\/ gain_value in -mm option (default 1)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t
+contrast	./tiny_obj_loader.h	/^  real_t contrast;          \/\/ gain_value in -mm option (default 1)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t
 copyBuffer	./vulkantut.cpp	/^		void copyBuffer(VkBuffer srcBuffer, VkBuffer dstBuffer, VkDeviceSize size){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 copyBufferToImage	./vulkantut.cpp	/^		void copyBufferToImage(VkBuffer buffer, VkImage image, uint32_t width, uint32_t height){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createBuffer	./vulkantut.cpp	/^		void createBuffer(VkDeviceSize size, VkBufferUsageFlags usage$/;"	f	class:VulkanTut	typeref:typename:void	file:
+createColorResources	./vulkantut.cpp	/^		void createColorResources(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createCommandBuffers	./vulkantut.cpp	/^		void createCommandBuffers(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createCommandPool	./vulkantut.cpp	/^		void createCommandPool(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createDepthResources	./vulkantut.cpp	/^		void createDepthResources(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
@@ -273,8 +244,8 @@ createDescriptorSetLayout	./vulkantut.cpp	/^		void createDescriptorSetLayout(){$
 createDescriptorSets	./vulkantut.cpp	/^		void createDescriptorSets(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createFramebuffers	./vulkantut.cpp	/^		void createFramebuffers(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createGraphicsPipeline	./vulkantut.cpp	/^		void createGraphicsPipeline(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-createImage	./vulkantut.cpp	/^		void createImage(uint32_t width, uint32_t height, VkFormat format, VkImageTiling tiling, $/;"	f	class:VulkanTut	typeref:typename:void	file:
-createImageView	./vulkantut.cpp	/^		VkImageView createImageView(VkImage image, VkFormat format, VkImageAspectFlags aspectFlags){$/;"	f	class:VulkanTut	typeref:typename:VkImageView	file:
+createImage	./vulkantut.cpp	/^		void createImage(uint32_t width, uint32_t height, uint32_t mipLevels, $/;"	f	class:VulkanTut	typeref:typename:void	file:
+createImageView	./vulkantut.cpp	/^		VkImageView createImageView(VkImage image, VkFormat format, VkImageAspectFlags aspectFlags, ui/;"	f	class:VulkanTut	typeref:typename:VkImageView	file:
 createImageViews	./vulkantut.cpp	/^		void createImageViews(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createIndexBuffer	./vulkantut.cpp	/^		void createIndexBuffer(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createInstance	./vulkantut.cpp	/^		void createInstance(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
@@ -289,7 +260,6 @@ createTextureImageView	./vulkantut.cpp	/^		void createTextureImageView(){$/;"	f	
 createTextureSampler	./vulkantut.cpp	/^		void createTextureSampler(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createUniformBuffers	./vulkantut.cpp	/^		void createUniformBuffers(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 createVertexBuffer	./vulkantut.cpp	/^		void createVertexBuffer(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-cross	./tiny_obj_loader.h	/^inline TinyObjPoint cross(const TinyObjPoint &v1, const TinyObjPoint &v2) {$/;"	f	namespace:tinyobj	typeref:typename:TinyObjPoint
 cur_x	./stb_image.h	/^   int cur_x, cur_y;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 cur_y	./stb_image.h	/^   int cur_x, cur_y;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 currentFrame	./vulkantut.cpp	/^		uint32_t currentFrame = 0;$/;"	m	class:VulkanTut	typeref:typename:uint32_t	file:
@@ -331,31 +301,26 @@ descriptorSetLayout	./vulkantut.cpp	/^		VkDescriptorSetLayout descriptorSetLayou
 descriptorSets	./vulkantut.cpp	/^		std::vector<VkDescriptorSet> descriptorSets;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkDescriptorSet>	file:
 device	./vulkantut.cpp	/^		VkDevice device;$/;"	m	class:VulkanTut	typeref:typename:VkDevice	file:
 deviceExtensions	./vulkantut.cpp	/^		const std::vector<const char*> deviceExtensions = {VK_KHR_SWAPCHAIN_EXTENSION_NAME};$/;"	m	class:VulkanTut	typeref:typename:const std::vector<const char * >	file:
-diffuse	./tiny_obj_loader.h	/^  real_t diffuse[3];$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t[3]
-diffuse_texname	./tiny_obj_loader.h	/^  std::string diffuse_texname;   \/\/ map_Kd$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-diffuse_texopt	./tiny_obj_loader.h	/^  texture_option_t diffuse_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-displacement_texname	./tiny_obj_loader.h	/^  std::string displacement_texname;        \/\/ disp$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-displacement_texopt	./tiny_obj_loader.h	/^  texture_option_t displacement_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-dissolve	./tiny_obj_loader.h	/^  real_t dissolve;  \/\/ 1 == opaque; 0 == fully transparent$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-dot	./tiny_obj_loader.h	/^inline real_t dot(const TinyObjPoint &v1, const TinyObjPoint &v2) {$/;"	f	namespace:tinyobj	typeref:typename:real_t
+diffuse	./tiny_obj_loader.h	/^  real_t diffuse[3];$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t[3]
+diffuse_texname	./tiny_obj_loader.h	/^  std::string diffuse_texname;             \/\/ map_Kd$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+diffuse_texopt	./tiny_obj_loader.h	/^  texture_option_t diffuse_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+displacement_texname	./tiny_obj_loader.h	/^  std::string displacement_texname;        \/\/ disp$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+displacement_texopt	./tiny_obj_loader.h	/^  texture_option_t displacement_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+dissolve	./tiny_obj_loader.h	/^  real_t dissolve;  \/\/ 1 == opaque; 0 == fully transparent$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
 drawFrame	./vulkantut.cpp	/^		void drawFrame(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-dummy	./tiny_obj_loader.h	/^  int dummy;  \/\/ Suppress padding warning.$/;"	m	struct:tinyobj::material_t	typeref:typename:int
+dummy	./tiny_obj_loader.h	/^  int dummy;  \/\/ Suppress padding warning.$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:int
 eflags	./stb_image.h	/^   int flags, bgindex, ratio, transparent, eflags;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
-emission	./tiny_obj_loader.h	/^  real_t emission[3];$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t[3]
-emissive_texname	./tiny_obj_loader.h	/^  std::string emissive_texname;   \/\/ map_Ke$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-emissive_texopt	./tiny_obj_loader.h	/^  texture_option_t emissive_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
+emission	./tiny_obj_loader.h	/^  real_t emission[3];$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t[3]
+emissive_texname	./tiny_obj_loader.h	/^  std::string emissive_texname;   \/\/ map_Ke$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+emissive_texopt	./tiny_obj_loader.h	/^  texture_option_t emissive_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
 enableValidationLayers	./vulkantut.cpp	/^	const bool enableValidationLayers = false;$/;"	m	class:VulkanTut	typeref:typename:const bool	file:
 enableValidationLayers	./vulkantut.cpp	/^	const bool enableValidationLayers = true;$/;"	m	class:VulkanTut	typeref:typename:const bool	file:
 endSingleTimeCommands	./vulkantut.cpp	/^		void endSingleTimeCommands(VkCommandBuffer commandBuffer){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 eob_run	./stb_image.h	/^   int            eob_run;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 eof	./stb_image.h	/^   int      (*eof)   (void *user);                       \/\/ returns nonzero if we are at end o/;"	m	struct:__anon46384fc30208	typeref:typename:int (*)(void * user)
-error_	./tiny_obj_loader.h	/^  std::string error_;$/;"	m	class:tinyobj::ObjReader	typeref:typename:std::string
 expanded	./stb_image.h	/^   stbi_uc *idata, *expanded, *out;$/;"	m	struct:__anon46384fc30e08	typeref:typename:stbi_uc *
-exportGroupsToShape	./tiny_obj_loader.h	/^static bool exportGroupsToShape(shape_t *shape, const PrimGroup &prim_group,$/;"	f	namespace:tinyobj	typeref:typename:bool
+exportFaceGroupToShape	./tiny_obj_loader.h	/^static bool exportFaceGroupToShape($/;"	f	namespace:tinyobj	typeref:typename:bool
 extra_read	./stb_image.h	/^   int extra_read;$/;"	m	struct:__anon46384fc31008	typeref:typename:int
-faceGroup	./tiny_obj_loader.h	/^  std::vector<face_t> faceGroup;$/;"	m	struct:tinyobj::PrimGroup	typeref:typename:std::vector<face_t>
-face_t	./tiny_obj_loader.h	/^  face_t() : smoothing_group_id(0), pad_(0) {}$/;"	f	struct:tinyobj::face_t
-face_t	./tiny_obj_loader.h	/^struct face_t {$/;"	s	namespace:tinyobj
 fast	./stb_image.h	/^   stbi__uint16 fast[1 << STBI__ZFAST_BITS];$/;"	m	struct:__anon46384fc30b08	typeref:typename:stbi__uint16[]
 fast	./stb_image.h	/^   stbi_uc  fast[1 << FAST_BITS];$/;"	m	struct:__anon46384fc30708	typeref:typename:stbi_uc[]
 fast_ac	./stb_image.h	/^   stbi__int16 fast_ac[4][1 << FAST_BITS];$/;"	m	struct:__anon46384fc30808	typeref:typename:stbi__int16[4][]
@@ -367,24 +332,27 @@ first	./stb_image.h	/^   stbi_uc first;$/;"	m	struct:__anon46384fc31208	typeref:
 first_row_filter	./stb_image.h	/^static stbi_uc first_row_filter[5] =$/;"	v	typeref:typename:stbi_uc[5]
 firstcode	./stb_image.h	/^   stbi__uint16 firstcode[16];$/;"	m	struct:__anon46384fc30b08	typeref:typename:stbi__uint16[16]
 firstsymbol	./stb_image.h	/^   stbi__uint16 firstsymbol[16];$/;"	m	struct:__anon46384fc30b08	typeref:typename:stbi__uint16[16]
-fixIndex	./tiny_obj_loader.h	/^static inline bool fixIndex(int idx, int n, int *ret, bool allow_zero,$/;"	f	namespace:tinyobj	typeref:typename:bool
+fixIndex	./tiny_obj_loader.h	/^static inline int fixIndex(int idx, int n) {$/;"	f	namespace:tinyobj	typeref:typename:int
 flags	./stb_image.h	/^   int flags, bgindex, ratio, transparent, eflags;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
-floatValues	./tiny_obj_loader.h	/^  std::vector<real_t> floatValues;$/;"	m	struct:tinyobj::tag_t	typeref:typename:std::vector<real_t>
+floatValues	./tiny_obj_loader.h	/^  std::vector<real_t> floatValues;$/;"	m	struct:tinyobj::__anonff1eb1cc0408	typeref:typename:std::vector<real_t>
 formats	./vulkantut.cpp	/^	std::vector<VkSurfaceFormatKHR> formats;$/;"	m	struct:SwapChainSupportDetails	typeref:typename:std::vector<VkSurfaceFormatKHR>	file:
 framebufferResizeCallback	./vulkantut.cpp	/^		static void framebufferResizeCallback(GLFWwindow* window, int width, int height){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 framebufferResized	./vulkantut.cpp	/^		bool framebufferResized = false;$/;"	m	class:VulkanTut	typeref:typename:bool	file:
+generateMipmaps	./vulkantut.cpp	/^		void generateMipmaps(VkImage image, VkFormat imageFormat, int32_t texWidth, int32_t texHeight,/;"	f	class:VulkanTut	typeref:typename:void	file:
 getAttributeDescriptions	./vulkantut.cpp	/^	static std::array<VkVertexInputAttributeDescription, 3> getAttributeDescriptions(){$/;"	f	struct:Vertex	typeref:typename:std::array<VkVertexInputAttributeDescription,3>	file:
 getBindingDescription	./vulkantut.cpp	/^	static VkVertexInputBindingDescription getBindingDescription(){$/;"	f	struct:Vertex	typeref:typename:VkVertexInputBindingDescription	file:
+getMaxUsableSampleCount	./vulkantut.cpp	/^		VkSampleCountFlagBits getMaxUsableSampleCount(){$/;"	f	class:VulkanTut	typeref:typename:VkSampleCountFlagBits	file:
 getRequiredExtensions	./vulkantut.cpp	/^		void getRequiredExtensions(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 graphicsFamily	./vulkantut.cpp	/^	std::optional<uint32_t> graphicsFamily;$/;"	m	struct:QueueFamilyIndices	typeref:typename:std::optional<uint32_t>	file:
 graphicsPipeline	./vulkantut.cpp	/^		VkPipeline graphicsPipeline;$/;"	m	class:VulkanTut	typeref:typename:VkPipeline	file:
 graphicsQueue	./vulkantut.cpp	/^		VkQueue graphicsQueue;$/;"	m	class:VulkanTut	typeref:typename:VkQueue	file:
-group_cb	./tiny_obj_loader.h	/^  void (*group_cb)(void *user_data, const char **names, int num_names);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,const char ** names,int num_names)
+group_cb	./tiny_obj_loader.h	/^  void (*group_cb)(void *user_data, const char **names, int num_names);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,const char ** names,int num_names)
 h	./stb_image.h	/^      int h,v;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 h	./stb_image.h	/^   int w,h;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 h2	./stb_image.h	/^      int x,y,w2,h2;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 ha	./stb_image.h	/^      int hd,ha;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 hasStencilComponent	./vulkantut.cpp	/^		bool hasStencilComponent(VkFormat format){$/;"	f	class:VulkanTut	typeref:typename:bool	file:
+hash	./vulkantut.cpp	/^	template<> struct hash<Vertex>{$/;"	s	namespace:std	file:
 hd	./stb_image.h	/^      int hd,ha;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 history	./stb_image.h	/^   stbi_uc *history;$/;"	m	struct:__anon46384fc31308	typeref:typename:stbi_uc *
 hit_zeof_once	./stb_image.h	/^   int hit_zeof_once;$/;"	m	struct:__anon46384fc30c08	typeref:typename:int
@@ -395,9 +363,9 @@ huff_dc	./stb_image.h	/^   stbi__huffman huff_dc[4];$/;"	m	struct:__anon46384fc3
 id	./stb_image.h	/^      int id;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 idata	./stb_image.h	/^   stbi_uc *idata, *expanded, *out;$/;"	m	struct:__anon46384fc30e08	typeref:typename:stbi_uc *
 idct_block_kernel	./stb_image.h	/^   void (*idct_block_kernel)(stbi_uc *out, int out_stride, short data[64]);$/;"	m	struct:__anon46384fc30808	typeref:typename:void (*)(stbi_uc * out,int out_stride,short data[64])
-illum	./tiny_obj_loader.h	/^  int illum;$/;"	m	struct:tinyobj::material_t	typeref:typename:int
+illum	./tiny_obj_loader.h	/^  int illum;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:int
 imageAvailableSemaphores	./vulkantut.cpp	/^		std::vector<VkSemaphore> imageAvailableSemaphores;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkSemaphore>	file:
-imfchan	./tiny_obj_loader.h	/^  char imfchan;  \/\/ -imfchan (the default for bump is 'l' and for decal is 'm')$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:char
+imfchan	./tiny_obj_loader.h	/^  char imfchan;  \/\/ -imfchan (the default for bump is 'l' and for decal is 'm')$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:char
 img_buffer	./stb_image.h	/^   stbi_uc *img_buffer, *img_buffer_end;$/;"	m	struct:__anon46384fc30308	typeref:typename:stbi_uc *
 img_buffer_end	./stb_image.h	/^   stbi_uc *img_buffer, *img_buffer_end;$/;"	m	struct:__anon46384fc30308	typeref:typename:stbi_uc *
 img_buffer_original	./stb_image.h	/^   stbi_uc *img_buffer_original, *img_buffer_original_end;$/;"	m	struct:__anon46384fc30308	typeref:typename:stbi_uc *
@@ -416,34 +384,26 @@ img_y	./stb_image.h	/^   stbi__uint32 img_x, img_y;$/;"	m	struct:__anon46384fc30
 inFlightFences	./vulkantut.cpp	/^		std::vector<VkFence> inFlightFences;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkFence>	file:
 indexBuffer	./vulkantut.cpp	/^		VkBuffer indexBuffer;$/;"	m	class:VulkanTut	typeref:typename:VkBuffer	file:
 indexBufferMemory	./vulkantut.cpp	/^		VkDeviceMemory indexBufferMemory;$/;"	m	class:VulkanTut	typeref:typename:VkDeviceMemory	file:
-index_cb	./tiny_obj_loader.h	/^  void (*index_cb)(void *user_data, index_t *indices, int num_indices);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,index_t * indices,int num_indices)
-index_t	./tiny_obj_loader.h	/^struct index_t {$/;"	s	namespace:tinyobj
-indices	./tiny_obj_loader.h	/^  std::vector<index_t> indices;        \/\/ indices for vertices(poly lines)$/;"	m	struct:tinyobj::lines_t	typeref:typename:std::vector<index_t>
-indices	./tiny_obj_loader.h	/^  std::vector<index_t> indices;  \/\/ indices for points$/;"	m	struct:tinyobj::points_t	typeref:typename:std::vector<index_t>
-indices	./tiny_obj_loader.h	/^  std::vector<index_t> indices;$/;"	m	struct:tinyobj::mesh_t	typeref:typename:std::vector<index_t>
+index_cb	./tiny_obj_loader.h	/^  void (*index_cb)(void *user_data, index_t *indices, int num_indices);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,index_t * indices,int num_indices)
+index_t	./tiny_obj_loader.h	/^} index_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0508
+indices	./tiny_obj_loader.h	/^  std::vector<index_t> indices;$/;"	m	struct:tinyobj::__anonff1eb1cc0608	typeref:typename:std::vector<index_t>
 indices	./vulkantut.cpp	/^		std::vector<uint32_t> indices;$/;"	m	class:VulkanTut	typeref:typename:std::vector<uint32_t>	file:
 initVulkan	./vulkantut.cpp	/^		void initVulkan(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 initWindow	./vulkantut.cpp	/^		void initWindow(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 instance	./vulkantut.cpp	/^		VkInstance instance;$/;"	m	class:VulkanTut	typeref:typename:VkInstance	file:
-intValues	./tiny_obj_loader.h	/^  std::vector<int> intValues;$/;"	m	struct:tinyobj::tag_t	typeref:typename:std::vector<int>
+intValues	./tiny_obj_loader.h	/^  std::vector<int> intValues;$/;"	m	struct:tinyobj::__anonff1eb1cc0408	typeref:typename:std::vector<int>
 io	./stb_image.h	/^   stbi_io_callbacks io;$/;"	m	struct:__anon46384fc30308	typeref:typename:stbi_io_callbacks
 io_user_data	./stb_image.h	/^   void *io_user_data;$/;"	m	struct:__anon46384fc30308	typeref:typename:void *
-ior	./tiny_obj_loader.h	/^  real_t ior;       \/\/ index of refraction$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
+ior	./tiny_obj_loader.h	/^  real_t ior;       \/\/ index of refraction$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
 isComplete	./vulkantut.cpp	/^	bool isComplete(){$/;"	f	struct:QueueFamilyIndices	typeref:typename:bool	file:
 isDeviceSuitable	./vulkantut.cpp	/^		bool isDeviceSuitable(VkPhysicalDevice device){$/;"	f	class:VulkanTut	typeref:typename:bool	file:
 jfif	./stb_image.h	/^   int            jfif;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
-joint_and_weight_t	./tiny_obj_loader.h	/^struct joint_and_weight_t {$/;"	s	namespace:tinyobj
-joint_id	./tiny_obj_loader.h	/^  int joint_id;$/;"	m	struct:tinyobj::joint_and_weight_t	typeref:typename:int
 length	./stb_image.h	/^   stbi__uint32 length;$/;"	m	struct:__anon46384fc30d08	typeref:typename:stbi__uint32
 lflags	./stb_image.h	/^   int lflags;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 line0	./stb_image.h	/^   stbi_uc *line0,*line1;$/;"	m	struct:__anon46384fc30a08	typeref:typename:stbi_uc *
 line1	./stb_image.h	/^   stbi_uc *line0,*line1;$/;"	m	struct:__anon46384fc30a08	typeref:typename:stbi_uc *
-lineGroup	./tiny_obj_loader.h	/^  std::vector<__line_t> lineGroup;$/;"	m	struct:tinyobj::PrimGroup	typeref:typename:std::vector<__line_t>
-line_number	./tiny_obj_loader.h	/^  size_t line_number;$/;"	m	struct:tinyobj::warning_context	typeref:typename:size_t
 line_size	./stb_image.h	/^   int line_size;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 linebuf	./stb_image.h	/^      stbi_uc *linebuf;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:stbi_uc *
-lines	./tiny_obj_loader.h	/^  lines_t lines;$/;"	m	struct:tinyobj::shape_t	typeref:typename:lines_t
-lines_t	./tiny_obj_loader.h	/^struct lines_t {$/;"	s	namespace:tinyobj
 loadModel	./vulkantut.cpp	/^		void loadModel(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 load_jpeg_image	./stb_image.h	/^static stbi_uc *load_jpeg_image(stbi__jpeg *z, int *out_x, int *out_y, int *comp, int req_comp)$/;"	f	typeref:typename:stbi_uc *
 lpal	./stb_image.h	/^   stbi_uc lpal[256][4];$/;"	m	struct:__anon46384fc31308	typeref:typename:stbi_uc[256][4]
@@ -453,74 +413,70 @@ ma	./stb_image.h	/^   unsigned int mr,mg,mb,ma, all_a;$/;"	m	struct:__anon46384f
 main	./vulkantut.cpp	/^int main(){$/;"	f	typeref:typename:int
 mainLoop	./vulkantut.cpp	/^		void mainLoop(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 marker	./stb_image.h	/^   unsigned char  marker;      \/\/ marker seen while filling entropy buffer$/;"	m	struct:__anon46384fc30808	typeref:typename:unsigned char
-material_ids	./tiny_obj_loader.h	/^  std::vector<int> material_ids;  \/\/ per-face material ID$/;"	m	struct:tinyobj::mesh_t	typeref:typename:std::vector<int>
-material_t	./tiny_obj_loader.h	/^struct material_t {$/;"	s	namespace:tinyobj
-materials_	./tiny_obj_loader.h	/^  std::vector<material_t> materials_;$/;"	m	class:tinyobj::ObjReader	typeref:typename:std::vector<material_t>
+material_ids	./tiny_obj_loader.h	/^  std::vector<int> material_ids;                 \/\/ per-face material ID$/;"	m	struct:tinyobj::__anonff1eb1cc0608	typeref:typename:std::vector<int>
+material_t	./tiny_obj_loader.h	/^} material_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0308
 max_x	./stb_image.h	/^   int max_x, max_y;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 max_y	./stb_image.h	/^   int max_x, max_y;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 maxcode	./stb_image.h	/^   int maxcode[17];$/;"	m	struct:__anon46384fc30b08	typeref:typename:int[17]
 maxcode	./stb_image.h	/^   unsigned int maxcode[18];$/;"	m	struct:__anon46384fc30708	typeref:typename:unsigned int[18]
 mb	./stb_image.h	/^   unsigned int mr,mg,mb,ma, all_a;$/;"	m	struct:__anon46384fc31008	typeref:typename:unsigned int
-mesh	./tiny_obj_loader.h	/^  mesh_t mesh;$/;"	m	struct:tinyobj::shape_t	typeref:typename:mesh_t
-mesh_t	./tiny_obj_loader.h	/^struct mesh_t {$/;"	s	namespace:tinyobj
-metallic	./tiny_obj_loader.h	/^  real_t metallic;             \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-metallic_texname	./tiny_obj_loader.h	/^  std::string metallic_texname;   \/\/ map_Pm$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-metallic_texopt	./tiny_obj_loader.h	/^  texture_option_t metallic_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
+mesh	./tiny_obj_loader.h	/^  mesh_t mesh;$/;"	m	struct:tinyobj::__anonff1eb1cc0708	typeref:typename:mesh_t
+mesh_t	./tiny_obj_loader.h	/^} mesh_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0608
+metallic	./tiny_obj_loader.h	/^  real_t metallic;             \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+metallic_texname	./tiny_obj_loader.h	/^  std::string metallic_texname;   \/\/ map_Pm$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+metallic_texopt	./tiny_obj_loader.h	/^  texture_option_t metallic_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
 mg	./stb_image.h	/^   unsigned int mr,mg,mb,ma, all_a;$/;"	m	struct:__anon46384fc31008	typeref:typename:unsigned int
+mipLevels	./vulkantut.cpp	/^		uint32_t mipLevels;$/;"	m	class:VulkanTut	typeref:typename:uint32_t	file:
 model	./vulkantut.cpp	/^	glm::mat4 model;$/;"	m	struct:UniformBufferObject	typeref:typename:glm::mat4	file:
 mr	./stb_image.h	/^   unsigned int mr,mg,mb,ma, all_a;$/;"	m	struct:__anon46384fc31008	typeref:typename:unsigned int
-mtl_search_path	./tiny_obj_loader.h	/^  std::string mtl_search_path;$/;"	m	struct:tinyobj::ObjReaderConfig	typeref:typename:std::string
-mtllib_cb	./tiny_obj_loader.h	/^  void (*mtllib_cb)(void *user_data, const material_t *materials,$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,const material_t * materials,int num_materials)
-name	./tiny_obj_loader.h	/^  std::string name;$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-name	./tiny_obj_loader.h	/^  std::string name;$/;"	m	struct:tinyobj::shape_t	typeref:typename:std::string
-name	./tiny_obj_loader.h	/^  std::string name;$/;"	m	struct:tinyobj::tag_t	typeref:typename:std::string
+msaaSamples	./vulkantut.cpp	/^		VkSampleCountFlagBits msaaSamples = VK_SAMPLE_COUNT_1_BIT;$/;"	m	class:VulkanTut	typeref:typename:VkSampleCountFlagBits	file:
+mtllib_cb	./tiny_obj_loader.h	/^  void (*mtllib_cb)(void *user_data, const material_t *materials,$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,const material_t * materials,int num_materials)
+name	./tiny_obj_loader.h	/^  std::string name;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+name	./tiny_obj_loader.h	/^  std::string name;$/;"	m	struct:tinyobj::__anonff1eb1cc0408	typeref:typename:std::string
+name	./tiny_obj_loader.h	/^  std::string name;$/;"	m	struct:tinyobj::__anonff1eb1cc0708	typeref:typename:std::string
 nomore	./stb_image.h	/^   int            nomore;      \/\/ flag if we saw a marker so must stop$/;"	m	struct:__anon46384fc30808	typeref:typename:int
-normal_cb	./tiny_obj_loader.h	/^  void (*normal_cb)(void *user_data, real_t x, real_t y, real_t z);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z)
-normal_index	./tiny_obj_loader.h	/^  int normal_index;$/;"	m	struct:tinyobj::index_t	typeref:typename:int
-normal_texname	./tiny_obj_loader.h	/^  std::string normal_texname;     \/\/ norm. For normal mapping.$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-normal_texopt	./tiny_obj_loader.h	/^  texture_option_t normal_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-normals	./tiny_obj_loader.h	/^  std::vector<real_t> normals;         \/\/ 'vn'$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<real_t>
+normal_cb	./tiny_obj_loader.h	/^  void (*normal_cb)(void *user_data, real_t x, real_t y, real_t z);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z)
+normal_index	./tiny_obj_loader.h	/^  int normal_index;$/;"	m	struct:tinyobj::__anonff1eb1cc0508	typeref:typename:int
+normal_texname	./tiny_obj_loader.h	/^  std::string normal_texname;     \/\/ norm. For normal mapping.$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+normal_texopt	./tiny_obj_loader.h	/^  texture_option_t normal_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+normals	./tiny_obj_loader.h	/^  std::vector<real_t> normals;    \/\/ 'vn'$/;"	m	struct:tinyobj::__anonff1eb1cc0808	typeref:typename:std::vector<real_t>
 num_bits	./stb_image.h	/^   int num_bits;$/;"	m	struct:__anon46384fc30c08	typeref:typename:int
 num_channels	./stb_image.h	/^   int num_channels;$/;"	m	struct:__anon46384fc30508	typeref:typename:int
-num_face_vertices	./tiny_obj_loader.h	/^      num_face_vertices;          \/\/ The number of vertices per$/;"	m	struct:tinyobj::mesh_t	typeref:typename:std::vector<unsigned int>
+num_face_vertices	./tiny_obj_loader.h	/^  std::vector<unsigned char> num_face_vertices;  \/\/ The number of vertices per$/;"	m	struct:tinyobj::__anonff1eb1cc0608	typeref:typename:std::vector<unsigned char>
 num_ints	./tiny_obj_loader.h	/^  int num_ints;$/;"	m	struct:tinyobj::tag_sizes	typeref:typename:int
-num_line_vertices	./tiny_obj_loader.h	/^  std::vector<int> num_line_vertices;  \/\/ The number of vertices per line.$/;"	m	struct:tinyobj::lines_t	typeref:typename:std::vector<int>
 num_reals	./tiny_obj_loader.h	/^  int num_reals;$/;"	m	struct:tinyobj::tag_sizes	typeref:typename:int
 num_strings	./tiny_obj_loader.h	/^  int num_strings;$/;"	m	struct:tinyobj::tag_sizes	typeref:typename:int
 obj_shape	./tiny_obj_loader.h	/^struct obj_shape {$/;"	s	namespace:tinyobj
-object_cb	./tiny_obj_loader.h	/^  void (*object_cb)(void *user_data, const char *name);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,const char * name)
+object_cb	./tiny_obj_loader.h	/^  void (*object_cb)(void *user_data, const char *name);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,const char * name)
 offset	./stb_image.h	/^   int bpp, offset, hsz;$/;"	m	struct:__anon46384fc31008	typeref:typename:int
 operator ()	./tiny_obj_loader.h	/^bool MaterialFileReader::operator()(const std::string &matId,$/;"	f	class:tinyobj::MaterialFileReader	typeref:typename:bool
 operator ()	./tiny_obj_loader.h	/^bool MaterialStreamReader::operator()(const std::string &matId,$/;"	f	class:tinyobj::MaterialStreamReader	typeref:typename:bool
+operator ()	./vulkantut.cpp	/^		size_t operator()(Vertex const& vertex) const{$/;"	f	struct:std::hash	typeref:typename:size_t	file:
+operator ==	./vulkantut.cpp	/^	bool operator==(const Vertex& other) const{$/;"	f	struct:Vertex	typeref:typename:bool	file:
 order	./stb_image.h	/^   int scan_n, order[4];$/;"	m	struct:__anon46384fc30808	typeref:typename:int[4]
-origin_offset	./tiny_obj_loader.h	/^  real_t origin_offset[3];  \/\/ -o u [v [w]] (default 0 0 0)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t[3]
+origin_offset	./tiny_obj_loader.h	/^  real_t origin_offset[3];  \/\/ -o u [v [w]] (default 0 0 0)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t[3]
 otherRequiredExtensions	./vulkantut.cpp	/^		const std::vector<const char*> otherRequiredExtensions = {$/;"	m	class:VulkanTut	typeref:typename:const std::vector<const char * >	file:
 out	./stb_image.h	/^   stbi_uc *idata, *expanded, *out;$/;"	m	struct:__anon46384fc30e08	typeref:typename:stbi_uc *
 out	./stb_image.h	/^   stbi_uc *out;                 \/\/ output buffer (always 4 components)$/;"	m	struct:__anon46384fc31308	typeref:typename:stbi_uc *
-pad0	./tiny_obj_loader.h	/^  real_t pad0;$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-pad2	./tiny_obj_loader.h	/^  int pad2;$/;"	m	struct:tinyobj::material_t	typeref:typename:int
-pad_	./tiny_obj_loader.h	/^  int pad_;$/;"	m	struct:tinyobj::face_t	typeref:typename:int
+pad0	./tiny_obj_loader.h	/^  real_t pad0;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+pad1	./tiny_obj_loader.h	/^  real_t pad1;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+pad2	./tiny_obj_loader.h	/^  int pad2;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:int
 pal	./stb_image.h	/^   stbi_uc  pal[256][4];$/;"	m	struct:__anon46384fc31308	typeref:typename:stbi_uc[256][4]
 parse	./stb_image.h	/^   int parse, step;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 parseInt	./tiny_obj_loader.h	/^static inline int parseInt(const char **token) {$/;"	f	namespace:tinyobj	typeref:typename:int
 parseOnOff	./tiny_obj_loader.h	/^static inline bool parseOnOff(const char **token, bool default_value = true) {$/;"	f	namespace:tinyobj	typeref:typename:bool
-parseRawTriple	./tiny_obj_loader.h	/^static vertex_index_t parseRawTriple(const char **token) {$/;"	f	namespace:tinyobj	typeref:typename:vertex_index_t
-parseReal	./tiny_obj_loader.h	/^static inline bool parseReal(const char **token, real_t *out) {$/;"	f	namespace:tinyobj	typeref:typename:bool
+parseRawTriple	./tiny_obj_loader.h	/^static vertex_index parseRawTriple(const char **token) {$/;"	f	namespace:tinyobj	typeref:typename:vertex_index
 parseReal	./tiny_obj_loader.h	/^static inline real_t parseReal(const char **token, double default_value = 0.0) {$/;"	f	namespace:tinyobj	typeref:typename:real_t
 parseReal2	./tiny_obj_loader.h	/^static inline void parseReal2(real_t *x, real_t *y, const char **token,$/;"	f	namespace:tinyobj	typeref:typename:void
-parseReal3	./tiny_obj_loader.h	/^static inline void parseReal3(real_t *x, real_t *y, real_t *z,$/;"	f	namespace:tinyobj	typeref:typename:void
+parseReal3	./tiny_obj_loader.h	/^static inline void parseReal3(real_t *x, real_t *y, real_t *z, const char **token,$/;"	f	namespace:tinyobj	typeref:typename:void
 parseString	./tiny_obj_loader.h	/^static inline std::string parseString(const char **token) {$/;"	f	namespace:tinyobj	typeref:typename:std::string
 parseTagTriple	./tiny_obj_loader.h	/^static tag_sizes parseTagTriple(const char **token) {$/;"	f	namespace:tinyobj	typeref:typename:tag_sizes
 parseTextureType	./tiny_obj_loader.h	/^static inline texture_type_t parseTextureType($/;"	f	namespace:tinyobj	typeref:typename:texture_type_t
-parseTriple	./tiny_obj_loader.h	/^static bool parseTriple(const char **token, int vsize, int vnsize, int vtsize,$/;"	f	namespace:tinyobj	typeref:typename:bool
-parseVertexWithColor	./tiny_obj_loader.h	/^static inline int parseVertexWithColor(real_t *x, real_t *y, real_t *z,$/;"	f	namespace:tinyobj	typeref:typename:int
+parseTriple	./tiny_obj_loader.h	/^static vertex_index parseTriple(const char **token, int vsize, int vnsize,$/;"	f	namespace:tinyobj	typeref:typename:vertex_index
+parseV	./tiny_obj_loader.h	/^static inline void parseV(real_t *x, real_t *y, real_t *z, real_t *w,$/;"	f	namespace:tinyobj	typeref:typename:void
 physicalDevice	./vulkantut.cpp	/^		VkPhysicalDevice physicalDevice = VK_NULL_HANDLE;$/;"	m	class:VulkanTut	typeref:typename:VkPhysicalDevice	file:
 pickPhysicalDevice	./vulkantut.cpp	/^		void pickPhysicalDevice(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 pipelineLayout	./vulkantut.cpp	/^		VkPipelineLayout pipelineLayout;$/;"	m	class:VulkanTut	typeref:typename:VkPipelineLayout	file:
-pnpoly	./tiny_obj_loader.h	/^static int pnpoly(int nvert, T *vertx, T *verty, T testx, T testy) {$/;"	f	namespace:tinyobj	typeref:typename:int
-points	./tiny_obj_loader.h	/^  points_t points;$/;"	m	struct:tinyobj::shape_t	typeref:typename:points_t
-pointsGroup	./tiny_obj_loader.h	/^  std::vector<__points_t> pointsGroup;$/;"	m	struct:tinyobj::PrimGroup	typeref:typename:std::vector<__points_t>
-points_t	./tiny_obj_loader.h	/^struct points_t {$/;"	s	namespace:tinyobj
 populateDebugMessengerCreateInfo	./vulkantut.cpp	/^		void populateDebugMessengerCreateInfo(VkDebugUtilsMessengerCreateInfoEXT &createInfo){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 pos	./vulkantut.cpp	/^	glm::vec3 pos;$/;"	m	struct:Vertex	typeref:typename:glm::vec3	file:
 prefix	./stb_image.h	/^   stbi__int16 prefix;$/;"	m	struct:__anon46384fc31208	typeref:typename:stbi__int16
@@ -536,12 +492,9 @@ raw_data	./stb_image.h	/^      void *raw_data, *raw_coeff;$/;"	m	struct:__anon46
 read	./stb_image.h	/^   int      (*read)  (void *user,char *data,int size);   \/\/ fill 'data' with 'size' bytes.  re/;"	m	struct:__anon46384fc30208	typeref:typename:int (*)(void * user,char * data,int size)
 readFile	./vulkantut.cpp	/^		static std::vector<char> readFile(const std::string& filename){$/;"	f	class:VulkanTut	typeref:typename:std::vector<char>	file:
 read_from_callbacks	./stb_image.h	/^   int read_from_callbacks;$/;"	m	struct:__anon46384fc30308	typeref:typename:int
-real_t	./tiny_obj_loader.h	/^typedef double real_t;$/;"	t	namespace:tinyobj	typeref:typename:double
+real_t	./tiny_obj_loader.h	/^  typedef double real_t;$/;"	t	namespace:tinyobj	typeref:typename:double
 recordCommandBuffer	./vulkantut.cpp	/^		void recordCommandBuffer(VkCommandBuffer commandBuffer, uint32_t imageIndex, uint32_t currentF/;"	f	class:VulkanTut	typeref:typename:void	file:
 recreateSwapChain	./vulkantut.cpp	/^		void recreateSwapChain(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-reflection_texname	./tiny_obj_loader.h	/^  std::string reflection_texname;          \/\/ refl$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-reflection_texopt	./tiny_obj_loader.h	/^  texture_option_t reflection_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-removeUtf8Bom	./tiny_obj_loader.h	/^static inline std::string removeUtf8Bom(const std::string& input) {$/;"	f	namespace:tinyobj	typeref:typename:std::string
 renderFinishedSemaphores	./vulkantut.cpp	/^		std::vector<VkSemaphore> renderFinishedSemaphores;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkSemaphore>	file:
 renderPass	./vulkantut.cpp	/^		VkRenderPass renderPass;$/;"	m	class:VulkanTut	typeref:typename:VkRenderPass	file:
 requiredExtensions	./vulkantut.cpp	/^		std::vector<const char*> requiredExtensions;$/;"	m	class:VulkanTut	typeref:typename:std::vector<const char * >	file:
@@ -551,38 +504,33 @@ resample_row_func	./stb_image.h	/^typedef stbi_uc *(*resample_row_func)(stbi_uc 
 resample_row_hv_2_kernel	./stb_image.h	/^   stbi_uc *(*resample_row_hv_2_kernel)(stbi_uc *out, stbi_uc *in_near, stbi_uc *in_far, int w, /;"	m	struct:__anon46384fc30808	typeref:typename:stbi_uc * (*)(stbi_uc * out,stbi_uc * in_near,stbi_uc * in_far,int w,int hs)
 restart_interval	./stb_image.h	/^   int restart_interval, todo;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 rgb	./stb_image.h	/^   int            rgb;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
-roughness	./tiny_obj_loader.h	/^  real_t roughness;            \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-roughness_texname	./tiny_obj_loader.h	/^  std::string roughness_texname;  \/\/ map_Pr$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-roughness_texopt	./tiny_obj_loader.h	/^  texture_option_t roughness_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
+roughness	./tiny_obj_loader.h	/^  real_t roughness;            \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+roughness_texname	./tiny_obj_loader.h	/^  std::string roughness_texname;  \/\/ map_Pr$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+roughness_texopt	./tiny_obj_loader.h	/^  texture_option_t roughness_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
 run	./vulkantut.cpp	/^		void run(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
 s	./stb_image.h	/^   stbi__context *s;$/;"	m	struct:__anon46384fc30808	typeref:typename:stbi__context *
 s	./stb_image.h	/^   stbi__context *s;$/;"	m	struct:__anon46384fc30e08	typeref:typename:stbi__context *
 safeGetline	./tiny_obj_loader.h	/^static std::istream &safeGetline(std::istream &is, std::string &t) {$/;"	f	namespace:tinyobj	typeref:typename:std::istream &
-scale	./tiny_obj_loader.h	/^  real_t scale[3];          \/\/ -s u [v [w]] (default 1 1 1)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t[3]
+scale	./tiny_obj_loader.h	/^  real_t scale[3];          \/\/ -s u [v [w]] (default 1 1 1)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t[3]
 scan_n	./stb_image.h	/^   int scan_n, order[4];$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 setUpDebugMessenger	./vulkantut.cpp	/^		void setUpDebugMessenger(){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-shape_t	./tiny_obj_loader.h	/^struct shape_t {$/;"	s	namespace:tinyobj
-shapes_	./tiny_obj_loader.h	/^  std::vector<shape_t> shapes_;$/;"	m	class:tinyobj::ObjReader	typeref:typename:std::vector<shape_t>
-sharpness	./tiny_obj_loader.h	/^  real_t sharpness;         \/\/ -boost (default 1.0?)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t
-sheen	./tiny_obj_loader.h	/^  real_t sheen;                \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
-sheen_texname	./tiny_obj_loader.h	/^  std::string sheen_texname;      \/\/ map_Ps$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-sheen_texopt	./tiny_obj_loader.h	/^  texture_option_t sheen_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-shininess	./tiny_obj_loader.h	/^  real_t shininess;$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t
+shape_t	./tiny_obj_loader.h	/^} shape_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0708
+sharpness	./tiny_obj_loader.h	/^  real_t sharpness;         \/\/ -boost (default 1.0?)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t
+sheen	./tiny_obj_loader.h	/^  real_t sheen;                \/\/ [0, 1] default 0$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
+sheen_texname	./tiny_obj_loader.h	/^  std::string sheen_texname;      \/\/ map_Ps$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+sheen_texopt	./tiny_obj_loader.h	/^  texture_option_t sheen_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+shininess	./tiny_obj_loader.h	/^  real_t shininess;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t
 size	./stb_image.h	/^   stbi_uc  size[257];$/;"	m	struct:__anon46384fc30708	typeref:typename:stbi_uc[257]
 size	./stb_image.h	/^   stbi_uc  size[STBI__ZNSYMS];$/;"	m	struct:__anon46384fc30b08	typeref:typename:stbi_uc[]
 size	./stb_image.h	/^   stbi_uc size,type,channel;$/;"	m	struct:__anon46384fc31108	typeref:typename:stbi_uc
-skin_weight_t	./tiny_obj_loader.h	/^struct skin_weight_t {$/;"	s	namespace:tinyobj
-skin_weights	./tiny_obj_loader.h	/^  std::vector<skin_weight_t> skin_weights;$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<skin_weight_t>
 skip	./stb_image.h	/^   void     (*skip)  (void *user,int n);                 \/\/ skip the next 'n' bytes, or 'unget/;"	m	struct:__anon46384fc30208	typeref:typename:void (*)(void * user,int n)
-smoothing_group_id	./tiny_obj_loader.h	/^      smoothing_group_id;  \/\/ smoothing group id. 0 = smoothing groupd is off.$/;"	m	struct:tinyobj::face_t	typeref:typename:unsigned int
-smoothing_group_ids	./tiny_obj_loader.h	/^  std::vector<unsigned int> smoothing_group_ids;  \/\/ per-face smoothing group$/;"	m	struct:tinyobj::mesh_t	typeref:typename:std::vector<unsigned int>
 spec_end	./stb_image.h	/^   int            spec_end;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 spec_start	./stb_image.h	/^   int            spec_start;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
-specular	./tiny_obj_loader.h	/^  real_t specular[3];$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t[3]
-specular_highlight_texname	./tiny_obj_loader.h	/^  std::string specular_highlight_texname;  \/\/ map_Ns$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-specular_highlight_texopt	./tiny_obj_loader.h	/^  texture_option_t specular_highlight_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
-specular_texname	./tiny_obj_loader.h	/^  std::string specular_texname;  \/\/ map_Ks$/;"	m	struct:tinyobj::material_t	typeref:typename:std::string
-specular_texopt	./tiny_obj_loader.h	/^  texture_option_t specular_texopt;$/;"	m	struct:tinyobj::material_t	typeref:typename:texture_option_t
+specular	./tiny_obj_loader.h	/^  real_t specular[3];$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t[3]
+specular_highlight_texname	./tiny_obj_loader.h	/^  std::string specular_highlight_texname;  \/\/ map_Ns$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+specular_highlight_texopt	./tiny_obj_loader.h	/^  texture_option_t specular_highlight_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
+specular_texname	./tiny_obj_loader.h	/^  std::string specular_texname;            \/\/ map_Ks$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::string
+specular_texopt	./tiny_obj_loader.h	/^  texture_option_t specular_texopt;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:texture_option_t
 start_x	./stb_image.h	/^   int start_x, start_y;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 start_y	./stb_image.h	/^   int start_x, start_y;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 stbi__DNL	./stb_image.h	/^#define stbi__DNL(/;"	d
@@ -876,8 +824,9 @@ stbi_zlib_decode_malloc_guesssize	./stb_image.h	/^STBIDEF char *stbi_zlib_decode
 stbi_zlib_decode_malloc_guesssize_headerflag	./stb_image.h	/^STBIDEF char *stbi_zlib_decode_malloc_guesssize_headerflag(const char *buffer, int len, int init/;"	f	typeref:typename:STBIDEF char *
 stbi_zlib_decode_noheader_buffer	./stb_image.h	/^STBIDEF int stbi_zlib_decode_noheader_buffer(char *obuffer, int olen, const char *ibuffer, int i/;"	f	typeref:typename:STBIDEF int
 stbi_zlib_decode_noheader_malloc	./stb_image.h	/^STBIDEF char *stbi_zlib_decode_noheader_malloc(char const *buffer, int len, int *outlen)$/;"	f	typeref:typename:STBIDEF char *
+std	./vulkantut.cpp	/^namespace std{$/;"	n	file:
 step	./stb_image.h	/^   int parse, step;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
-stringValues	./tiny_obj_loader.h	/^  std::vector<std::string> stringValues;$/;"	m	struct:tinyobj::tag_t	typeref:typename:std::vector<std::string>
+stringValues	./tiny_obj_loader.h	/^  std::vector<std::string> stringValues;$/;"	m	struct:tinyobj::__anonff1eb1cc0408	typeref:typename:std::vector<std::string>
 succ_high	./stb_image.h	/^   int            succ_high;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 succ_low	./stb_image.h	/^   int            succ_low;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 suffix	./stb_image.h	/^   stbi_uc suffix;$/;"	m	struct:__anon46384fc31208	typeref:typename:stbi_uc
@@ -890,87 +839,66 @@ swapChainImageViews	./vulkantut.cpp	/^		std::vector<VkImageView> swapChainImageV
 swapChainImages	./vulkantut.cpp	/^		std::vector<VkImage> swapChainImages;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkImage>	file:
 tag_sizes	./tiny_obj_loader.h	/^  tag_sizes() : num_ints(0), num_reals(0), num_strings(0) {}$/;"	f	struct:tinyobj::tag_sizes
 tag_sizes	./tiny_obj_loader.h	/^struct tag_sizes {$/;"	s	namespace:tinyobj
-tag_t	./tiny_obj_loader.h	/^struct tag_t {$/;"	s	namespace:tinyobj
-tags	./tiny_obj_loader.h	/^  std::vector<tag_t> tags;                        \/\/ SubD tag$/;"	m	struct:tinyobj::mesh_t	typeref:typename:std::vector<tag_t>
+tag_t	./tiny_obj_loader.h	/^} tag_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0408
+tags	./tiny_obj_loader.h	/^  std::vector<tag_t> tags;                       \/\/ SubD tag$/;"	m	struct:tinyobj::__anonff1eb1cc0608	typeref:typename:std::vector<tag_t>
 texCoord	./vulkantut.cpp	/^	glm::vec2 texCoord;$/;"	m	struct:Vertex	typeref:typename:glm::vec2	file:
-texcoord_cb	./tiny_obj_loader.h	/^  void (*texcoord_cb)(void *user_data, real_t x, real_t y, real_t z);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z)
-texcoord_index	./tiny_obj_loader.h	/^  int texcoord_index;$/;"	m	struct:tinyobj::index_t	typeref:typename:int
-texcoord_ws	./tiny_obj_loader.h	/^  std::vector<real_t> texcoord_ws;  \/\/ 'vt'(w)$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<real_t>
-texcoords	./tiny_obj_loader.h	/^  std::vector<real_t> texcoords;       \/\/ 'vt'(uv)$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<real_t>
+texcoord_cb	./tiny_obj_loader.h	/^  void (*texcoord_cb)(void *user_data, real_t x, real_t y, real_t z);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z)
+texcoord_index	./tiny_obj_loader.h	/^  int texcoord_index;$/;"	m	struct:tinyobj::__anonff1eb1cc0508	typeref:typename:int
+texcoords	./tiny_obj_loader.h	/^  std::vector<real_t> texcoords;  \/\/ 'vt'$/;"	m	struct:tinyobj::__anonff1eb1cc0808	typeref:typename:std::vector<real_t>
 textureImage	./vulkantut.cpp	/^		VkImage textureImage;$/;"	m	class:VulkanTut	typeref:typename:VkImage	file:
 textureImageMemory	./vulkantut.cpp	/^		VkDeviceMemory textureImageMemory;$/;"	m	class:VulkanTut	typeref:typename:VkDeviceMemory	file:
 textureImageView	./vulkantut.cpp	/^		VkImageView textureImageView;$/;"	m	class:VulkanTut	typeref:typename:VkImageView	file:
 textureSampler	./vulkantut.cpp	/^		VkSampler textureSampler;$/;"	m	class:VulkanTut	typeref:typename:VkSampler	file:
-texture_option_t	./tiny_obj_loader.h	/^struct texture_option_t {$/;"	s	namespace:tinyobj
-texture_resolution	./tiny_obj_loader.h	/^  int texture_resolution;   \/\/ -texres resolution (No default value in the spec.$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:int
+texture_option_t	./tiny_obj_loader.h	/^} texture_option_t;$/;"	t	namespace:tinyobj	typeref:struct:tinyobj::__anonff1eb1cc0208
 texture_type_t	./tiny_obj_loader.h	/^} texture_type_t;$/;"	t	namespace:tinyobj	typeref:enum:tinyobj::__anonff1eb1cc0103
 tinyobj	./tiny_obj_loader.h	/^namespace tinyobj {$/;"	n
-toString	./tiny_obj_loader.h	/^static inline std::string toString(const T &t) {$/;"	f	namespace:tinyobj	typeref:typename:std::string
 todo	./stb_image.h	/^   int restart_interval, todo;$/;"	m	struct:__anon46384fc30808	typeref:typename:int
 tq	./stb_image.h	/^      int tq;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 transitionImageLayout	./vulkantut.cpp	/^		void transitionImageLayout(VkImage image, VkFormat format, VkImageLayout oldLayout,$/;"	f	class:VulkanTut	typeref:typename:void	file:
-transmittance	./tiny_obj_loader.h	/^  real_t transmittance[3];$/;"	m	struct:tinyobj::material_t	typeref:typename:real_t[3]
+transmittance	./tiny_obj_loader.h	/^  real_t transmittance[3];$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:real_t[3]
 transparent	./stb_image.h	/^   int flags, bgindex, ratio, transparent, eflags;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
-triangulate	./tiny_obj_loader.h	/^  bool triangulate;  \/\/ triangulate polygon?$/;"	m	struct:tinyobj::ObjReaderConfig	typeref:typename:bool
-triangulation_method	./tiny_obj_loader.h	/^  std::string triangulation_method;$/;"	m	struct:tinyobj::ObjReaderConfig	typeref:typename:std::string
 tryParseDouble	./tiny_obj_loader.h	/^static bool tryParseDouble(const char *s, const char *s_end, double *result) {$/;"	f	namespace:tinyobj	typeref:typename:bool
-turbulence	./tiny_obj_loader.h	/^  real_t turbulence[3];     \/\/ -t u [v [w]] (default 0 0 0)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:real_t[3]
+turbulence	./tiny_obj_loader.h	/^  real_t turbulence[3];     \/\/ -t u [v [w]] (default 0 0 0)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:real_t[3]
 type	./stb_image.h	/^   stbi__uint32 type;$/;"	m	struct:__anon46384fc30d08	typeref:typename:stbi__uint32
 type	./stb_image.h	/^   stbi_uc size,type,channel;$/;"	m	struct:__anon46384fc31108	typeref:typename:stbi_uc
-type	./tiny_obj_loader.h	/^  texture_type_t type;      \/\/ -type (default TEXTURE_TYPE_NONE)$/;"	m	struct:tinyobj::texture_option_t	typeref:typename:texture_type_t
+type	./tiny_obj_loader.h	/^  texture_type_t type;     \/\/ -type (default TEXTURE_TYPE_NONE)$/;"	m	struct:tinyobj::__anonff1eb1cc0208	typeref:typename:texture_type_t
 uniformBuffers	./vulkantut.cpp	/^		std::vector<VkBuffer> uniformBuffers;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkBuffer>	file:
 uniformBuffersMapped	./vulkantut.cpp	/^		std::vector<void*> uniformBuffersMapped;$/;"	m	class:VulkanTut	typeref:typename:std::vector<void * >	file:
 uniformBuffersMemory	./vulkantut.cpp	/^		std::vector<VkDeviceMemory> uniformBuffersMemory;$/;"	m	class:VulkanTut	typeref:typename:std::vector<VkDeviceMemory>	file:
-unknown_parameter	./tiny_obj_loader.h	/^  std::map<std::string, std::string> unknown_parameter;$/;"	m	struct:tinyobj::material_t	typeref:typename:std::map<std::string,std::string>
+unknown_parameter	./tiny_obj_loader.h	/^  std::map<std::string, std::string> unknown_parameter;$/;"	m	struct:tinyobj::__anonff1eb1cc0308	typeref:typename:std::map<std::string,std::string>
 updateUniformBuffer	./vulkantut.cpp	/^		void updateUniformBuffer(uint32_t currentFrame){$/;"	f	class:VulkanTut	typeref:typename:void	file:
-usemtl_cb	./tiny_obj_loader.h	/^  void (*usemtl_cb)(void *user_data, const char *name, int material_id);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,const char * name,int material_id)
+usemtl_cb	./tiny_obj_loader.h	/^  void (*usemtl_cb)(void *user_data, const char *name, int material_id);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,const char * name,int material_id)
 v	./stb_image.h	/^      int h,v;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 v	./tiny_obj_loader.h	/^  std::vector<real_t> v;$/;"	m	struct:tinyobj::obj_shape	typeref:typename:std::vector<real_t>
-v_idx	./tiny_obj_loader.h	/^  int v_idx, vt_idx, vn_idx;$/;"	m	struct:tinyobj::vertex_index_t	typeref:typename:int
-valid_	./tiny_obj_loader.h	/^  bool valid_;$/;"	m	class:tinyobj::ObjReader	typeref:typename:bool
+v_idx	./tiny_obj_loader.h	/^  int v_idx, vt_idx, vn_idx;$/;"	m	struct:tinyobj::vertex_index	typeref:typename:int
 validate_uint32	./stb_image.h	/^typedef unsigned char validate_uint32[sizeof(stbi__uint32)==4 ? 1 : -1];$/;"	t	typeref:typename:unsigned char[sizeof (stbi__uint32)==4?1:-1]
 validationLayers	./vulkantut.cpp	/^		const std::vector<const char*> validationLayers = {$/;"	m	class:VulkanTut	typeref:typename:const std::vector<const char * >	file:
 value	./stb_image.h	/^   stbi__uint16 value[STBI__ZNSYMS];$/;"	m	struct:__anon46384fc30b08	typeref:typename:stbi__uint16[]
 values	./stb_image.h	/^   stbi_uc  values[256];$/;"	m	struct:__anon46384fc30708	typeref:typename:stbi_uc[256]
 vertexBuffer	./vulkantut.cpp	/^		VkBuffer vertexBuffer;$/;"	m	class:VulkanTut	typeref:typename:VkBuffer	file:
 vertexBufferMemory	./vulkantut.cpp	/^		VkDeviceMemory vertexBufferMemory;$/;"	m	class:VulkanTut	typeref:typename:VkDeviceMemory	file:
-vertex_cb	./tiny_obj_loader.h	/^  void (*vertex_cb)(void *user_data, real_t x, real_t y, real_t z, real_t w);$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z,real_t w)
-vertex_color	./tiny_obj_loader.h	/^  bool vertex_color;$/;"	m	struct:tinyobj::ObjReaderConfig	typeref:typename:bool
-vertex_color_cb	./tiny_obj_loader.h	/^  void (*vertex_color_cb)(void *user_data, real_t x, real_t y, real_t z,$/;"	m	struct:tinyobj::callback_t	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z,real_t r,real_t g,real_t b,bool has_color)
-vertex_id	./tiny_obj_loader.h	/^  int vertex_id;  \/\/ Corresponding vertex index in `attrib_t::vertices`.$/;"	m	struct:tinyobj::skin_weight_t	typeref:typename:int
-vertex_index	./tiny_obj_loader.h	/^  int vertex_index;$/;"	m	struct:tinyobj::index_t	typeref:typename:int
-vertex_index_t	./tiny_obj_loader.h	/^  explicit vertex_index_t(int idx) : v_idx(idx), vt_idx(idx), vn_idx(idx) {}$/;"	f	struct:tinyobj::vertex_index_t
-vertex_index_t	./tiny_obj_loader.h	/^  vertex_index_t() : v_idx(-1), vt_idx(-1), vn_idx(-1) {}$/;"	f	struct:tinyobj::vertex_index_t
-vertex_index_t	./tiny_obj_loader.h	/^  vertex_index_t(int vidx, int vtidx, int vnidx)$/;"	f	struct:tinyobj::vertex_index_t
-vertex_index_t	./tiny_obj_loader.h	/^struct vertex_index_t {$/;"	s	namespace:tinyobj
-vertex_indices	./tiny_obj_loader.h	/^  std::vector<vertex_index_t> vertex_indices;  \/\/ face vertex indices.$/;"	m	struct:tinyobj::face_t	typeref:typename:std::vector<vertex_index_t>
-vertex_indices	./tiny_obj_loader.h	/^  std::vector<vertex_index_t> vertex_indices;$/;"	m	struct:tinyobj::__line_t	typeref:typename:std::vector<vertex_index_t>
-vertex_indices	./tiny_obj_loader.h	/^  std::vector<vertex_index_t> vertex_indices;$/;"	m	struct:tinyobj::__points_t	typeref:typename:std::vector<vertex_index_t>
-vertex_weights	./tiny_obj_loader.h	/^  std::vector<real_t> vertex_weights;  \/\/ 'v'(w)$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<real_t>
-vertices	./tiny_obj_loader.h	/^  std::vector<real_t> vertices;  \/\/ 'v'(xyz)$/;"	m	struct:tinyobj::attrib_t	typeref:typename:std::vector<real_t>
+vertex_cb	./tiny_obj_loader.h	/^  void (*vertex_cb)(void *user_data, real_t x, real_t y, real_t z, real_t w);$/;"	m	struct:tinyobj::callback_t_	typeref:typename:void (*)(void * user_data,real_t x,real_t y,real_t z,real_t w)
+vertex_index	./tiny_obj_loader.h	/^  explicit vertex_index(int idx) : v_idx(idx), vt_idx(idx), vn_idx(idx) {}$/;"	f	struct:tinyobj::vertex_index
+vertex_index	./tiny_obj_loader.h	/^  int vertex_index;$/;"	m	struct:tinyobj::__anonff1eb1cc0508	typeref:typename:int
+vertex_index	./tiny_obj_loader.h	/^  vertex_index() : v_idx(-1), vt_idx(-1), vn_idx(-1) {}$/;"	f	struct:tinyobj::vertex_index
+vertex_index	./tiny_obj_loader.h	/^  vertex_index(int vidx, int vtidx, int vnidx)$/;"	f	struct:tinyobj::vertex_index
+vertex_index	./tiny_obj_loader.h	/^struct vertex_index {$/;"	s	namespace:tinyobj
+vertices	./tiny_obj_loader.h	/^  std::vector<real_t> vertices;   \/\/ 'v'$/;"	m	struct:tinyobj::__anonff1eb1cc0808	typeref:typename:std::vector<real_t>
 vertices	./vulkantut.cpp	/^		std::vector<Vertex> vertices;$/;"	m	class:VulkanTut	typeref:typename:std::vector<Vertex>	file:
 view	./vulkantut.cpp	/^	glm::mat4 view;$/;"	m	struct:UniformBufferObject	typeref:typename:glm::mat4	file:
 vn	./tiny_obj_loader.h	/^  std::vector<real_t> vn;$/;"	m	struct:tinyobj::obj_shape	typeref:typename:std::vector<real_t>
-vn_idx	./tiny_obj_loader.h	/^  int v_idx, vt_idx, vn_idx;$/;"	m	struct:tinyobj::vertex_index_t	typeref:typename:int
+vn_idx	./tiny_obj_loader.h	/^  int v_idx, vt_idx, vn_idx;$/;"	m	struct:tinyobj::vertex_index	typeref:typename:int
 vs	./stb_image.h	/^   int hs,vs;   \/\/ expansion factor in each axis$/;"	m	struct:__anon46384fc30a08	typeref:typename:int
 vt	./tiny_obj_loader.h	/^  std::vector<real_t> vt;$/;"	m	struct:tinyobj::obj_shape	typeref:typename:std::vector<real_t>
-vt_idx	./tiny_obj_loader.h	/^  int v_idx, vt_idx, vn_idx;$/;"	m	struct:tinyobj::vertex_index_t	typeref:typename:int
+vt_idx	./tiny_obj_loader.h	/^  int v_idx, vt_idx, vn_idx;$/;"	m	struct:tinyobj::vertex_index	typeref:typename:int
 w	./stb_image.h	/^   int w,h;$/;"	m	struct:__anon46384fc31308	typeref:typename:int
 w2	./stb_image.h	/^      int x,y,w2,h2;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
 w_lores	./stb_image.h	/^   int w_lores; \/\/ horizontal pixels pre-expansion$/;"	m	struct:__anon46384fc30a08	typeref:typename:int
-warn	./tiny_obj_loader.h	/^  std::string *warn;$/;"	m	struct:tinyobj::warning_context	typeref:typename:std::string *
-warning_	./tiny_obj_loader.h	/^  std::string warning_;$/;"	m	class:tinyobj::ObjReader	typeref:typename:std::string
-warning_context	./tiny_obj_loader.h	/^struct warning_context {$/;"	s	namespace:tinyobj
-weight	./tiny_obj_loader.h	/^  real_t weight;$/;"	m	struct:tinyobj::joint_and_weight_t	typeref:typename:real_t
-weightValues	./tiny_obj_loader.h	/^  std::vector<joint_and_weight_t> weightValues;$/;"	m	struct:tinyobj::skin_weight_t	typeref:typename:std::vector<joint_and_weight_t>
 window	./vulkantut.cpp	/^		GLFWwindow* window;$/;"	m	class:VulkanTut	typeref:typename:GLFWwindow *	file:
 x	./stb_image.h	/^      int x,y,w2,h2;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
-x	./tiny_obj_loader.h	/^  real_t x, y, z;$/;"	m	struct:tinyobj::TinyObjPoint	typeref:typename:real_t
 y	./stb_image.h	/^      int x,y,w2,h2;$/;"	m	struct:__anon46384fc30808::__anon46384fc30908	typeref:typename:int
-y	./tiny_obj_loader.h	/^  real_t x, y, z;$/;"	m	struct:tinyobj::TinyObjPoint	typeref:typename:real_t
 ypos	./stb_image.h	/^   int ypos;    \/\/ which pre-expansion row we're on$/;"	m	struct:__anon46384fc30a08	typeref:typename:int
 ystep	./stb_image.h	/^   int ystep;   \/\/ how far through vertical expansion we are$/;"	m	struct:__anon46384fc30a08	typeref:typename:int
-z	./tiny_obj_loader.h	/^  real_t x, y, z;$/;"	m	struct:tinyobj::TinyObjPoint	typeref:typename:real_t
 z_distance	./stb_image.h	/^   stbi__zhuffman z_length, z_distance;$/;"	m	struct:__anon46384fc30c08	typeref:typename:stbi__zhuffman
 z_expandable	./stb_image.h	/^   int   z_expandable;$/;"	m	struct:__anon46384fc30c08	typeref:typename:int
 z_length	./stb_image.h	/^   stbi__zhuffman z_length, z_distance;$/;"	m	struct:__anon46384fc30c08	typeref:typename:stbi__zhuffman
@@ -979,6 +907,6 @@ zbuffer_end	./stb_image.h	/^   stbi_uc *zbuffer, *zbuffer_end;$/;"	m	struct:__an
 zout	./stb_image.h	/^   char *zout;$/;"	m	struct:__anon46384fc30c08	typeref:typename:char *
 zout_end	./stb_image.h	/^   char *zout_end;$/;"	m	struct:__anon46384fc30c08	typeref:typename:char *
 zout_start	./stb_image.h	/^   char *zout_start;$/;"	m	struct:__anon46384fc30c08	typeref:typename:char *
-~MaterialFileReader	./tiny_obj_loader.h	/^  virtual ~MaterialFileReader() TINYOBJ_OVERRIDE {}$/;"	f	class:tinyobj::MaterialFileReader
+~MaterialFileReader	./tiny_obj_loader.h	/^  virtual ~MaterialFileReader() {}$/;"	f	class:tinyobj::MaterialFileReader
 ~MaterialReader	./tiny_obj_loader.h	/^MaterialReader::~MaterialReader() {}$/;"	f	class:tinyobj::MaterialReader
-~MaterialStreamReader	./tiny_obj_loader.h	/^  virtual ~MaterialStreamReader() TINYOBJ_OVERRIDE {}$/;"	f	class:tinyobj::MaterialStreamReader
+~MaterialStreamReader	./tiny_obj_loader.h	/^  virtual ~MaterialStreamReader() {}$/;"	f	class:tinyobj::MaterialStreamReader
